@@ -1,0 +1,21 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const CategoryAssignmentController_1 = require("../controllers/CategoryAssignmentController");
+const auth_1 = require("../middleware/auth");
+const auth_2 = require("../middleware/auth");
+const types_1 = require("../types");
+const router = (0, express_1.Router)();
+router.use(auth_1.authenticate);
+router.use((0, auth_2.authorize)(types_1.UserRole.ADMIN));
+router.post('/', CategoryAssignmentController_1.CategoryAssignmentController.create);
+router.get('/', CategoryAssignmentController_1.CategoryAssignmentController.findAll);
+router.get('/category/:category_id', CategoryAssignmentController_1.CategoryAssignmentController.findByCategory);
+router.get('/attendant/:attendant_id', CategoryAssignmentController_1.CategoryAssignmentController.findByAttendant);
+router.get('/category/:category_id/available', CategoryAssignmentController_1.CategoryAssignmentController.getAvailableAttendants);
+router.get('/category/:category_id/assigned', CategoryAssignmentController_1.CategoryAssignmentController.getAssignedAttendants);
+router.get('/summary', CategoryAssignmentController_1.CategoryAssignmentController.getAssignmentSummary);
+router.delete('/:id', CategoryAssignmentController_1.CategoryAssignmentController.delete);
+router.delete('/', CategoryAssignmentController_1.CategoryAssignmentController.deleteByCategoryAndAttendant);
+exports.default = router;
+//# sourceMappingURL=categoryAssignments.js.map

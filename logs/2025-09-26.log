@@ -1,0 +1,184 @@
+{"timestamp":"2025-09-26T22:18:33.895Z","level":"info","message":"=== INÍCIO CREATE REPORT ===","data":null}
+{"timestamp":"2025-09-26T22:18:33.897Z","level":"info","message":"Request body:","data":"{\n  \"name\": \"sdas\",\n  \"description\": \"sdasdas\",\n  \"type\": \"general_tickets\",\n  \"parameters\": {\n    \"start_date\": \"2025-08-27\",\n    \"end_date\": \"2025-09-26\",\n    \"include_charts\": true,\n    \"export_format\": \"json\"\n  }\n}"}
+{"timestamp":"2025-09-26T22:18:33.898Z","level":"info","message":"User ID:","data":7}
+{"timestamp":"2025-09-26T22:18:33.899Z","level":"info","message":"Report data:","data":"{\n  \"name\": \"sdas\",\n  \"description\": \"sdasdas\",\n  \"type\": \"general_tickets\",\n  \"parameters\": {\n    \"start_date\": \"2025-08-27\",\n    \"end_date\": \"2025-09-26\",\n    \"include_charts\": true,\n    \"export_format\": \"json\"\n  }\n}"}
+{"timestamp":"2025-09-26T22:18:33.903Z","level":"info","message":"Chamando ReportModel.create...","data":null}
+{"timestamp":"2025-09-26T22:18:33.905Z","level":"error","message":"=== ERRO NO CREATE REPORT ===","data":null}
+{"timestamp":"2025-09-26T22:18:33.906Z","level":"error","message":"Erro detalhado:","data":{"errno":19,"code":"SQLITE_CONSTRAINT"}}
+{"timestamp":"2025-09-26T22:18:33.907Z","level":"error","message":"Stack trace:","data":"Error: SQLITE_CONSTRAINT: CHECK constraint failed: type IN ('sla_performance', 'ticket_volume', 'attendant_performance', 'category_analysis', 'custom')"}
+{"timestamp":"2025-09-26T22:18:37.956Z","level":"info","message":"=== INÍCIO CREATE REPORT ===","data":null}
+{"timestamp":"2025-09-26T22:18:37.957Z","level":"info","message":"Request body:","data":"{\n  \"name\": \"sdas\",\n  \"description\": \"sdasdas\",\n  \"type\": \"general_tickets\",\n  \"parameters\": {\n    \"start_date\": \"2025-08-27\",\n    \"end_date\": \"2025-09-26\",\n    \"include_charts\": true,\n    \"export_format\": \"json\"\n  }\n}"}
+{"timestamp":"2025-09-26T22:18:37.958Z","level":"info","message":"User ID:","data":7}
+{"timestamp":"2025-09-26T22:18:37.959Z","level":"info","message":"Report data:","data":"{\n  \"name\": \"sdas\",\n  \"description\": \"sdasdas\",\n  \"type\": \"general_tickets\",\n  \"parameters\": {\n    \"start_date\": \"2025-08-27\",\n    \"end_date\": \"2025-09-26\",\n    \"include_charts\": true,\n    \"export_format\": \"json\"\n  }\n}"}
+{"timestamp":"2025-09-26T22:18:37.960Z","level":"info","message":"Chamando ReportModel.create...","data":null}
+{"timestamp":"2025-09-26T22:18:37.965Z","level":"error","message":"=== ERRO NO CREATE REPORT ===","data":null}
+{"timestamp":"2025-09-26T22:18:37.966Z","level":"error","message":"Erro detalhado:","data":{"errno":19,"code":"SQLITE_CONSTRAINT"}}
+{"timestamp":"2025-09-26T22:18:37.967Z","level":"error","message":"Stack trace:","data":"Error: SQLITE_CONSTRAINT: CHECK constraint failed: type IN ('sla_performance', 'ticket_volume', 'attendant_performance', 'category_analysis', 'custom')"}
+{"timestamp":"2025-09-26T22:18:49.872Z","level":"info","message":"=== INÍCIO CREATE REPORT ===","data":null}
+{"timestamp":"2025-09-26T22:18:49.873Z","level":"info","message":"Request body:","data":"{\n  \"name\": \"sdas\",\n  \"description\": \"sdasdas\",\n  \"type\": \"general_tickets\",\n  \"parameters\": {\n    \"start_date\": \"2025-08-27\",\n    \"end_date\": \"2025-09-26\",\n    \"include_charts\": true,\n    \"export_format\": \"json\"\n  }\n}"}
+{"timestamp":"2025-09-26T22:18:49.874Z","level":"info","message":"User ID:","data":7}
+{"timestamp":"2025-09-26T22:18:49.875Z","level":"info","message":"Report data:","data":"{\n  \"name\": \"sdas\",\n  \"description\": \"sdasdas\",\n  \"type\": \"general_tickets\",\n  \"parameters\": {\n    \"start_date\": \"2025-08-27\",\n    \"end_date\": \"2025-09-26\",\n    \"include_charts\": true,\n    \"export_format\": \"json\"\n  }\n}"}
+{"timestamp":"2025-09-26T22:18:49.876Z","level":"info","message":"Chamando ReportModel.create...","data":null}
+{"timestamp":"2025-09-26T22:18:49.877Z","level":"error","message":"=== ERRO NO CREATE REPORT ===","data":null}
+{"timestamp":"2025-09-26T22:18:49.878Z","level":"error","message":"Erro detalhado:","data":{"errno":19,"code":"SQLITE_CONSTRAINT"}}
+{"timestamp":"2025-09-26T22:18:49.879Z","level":"error","message":"Stack trace:","data":"Error: SQLITE_CONSTRAINT: CHECK constraint failed: type IN ('sla_performance', 'ticket_volume', 'attendant_performance', 'category_analysis', 'custom')"}
+{"timestamp":"2025-09-26T22:21:32.658Z","level":"info","message":"=== INÍCIO CREATE REPORT ===","data":null}
+{"timestamp":"2025-09-26T22:21:32.659Z","level":"info","message":"Request body:","data":"{\n  \"name\": \"sadasdas\",\n  \"description\": \"asdasdas\",\n  \"type\": \"general_tickets\",\n  \"parameters\": {\n    \"start_date\": \"2025-08-27\",\n    \"end_date\": \"2025-09-26\",\n    \"include_charts\": true,\n    \"export_format\": \"json\"\n  }\n}"}
+{"timestamp":"2025-09-26T22:21:32.661Z","level":"info","message":"User ID:","data":7}
+{"timestamp":"2025-09-26T22:21:32.669Z","level":"info","message":"Report data:","data":"{\n  \"name\": \"sadasdas\",\n  \"description\": \"asdasdas\",\n  \"type\": \"general_tickets\",\n  \"parameters\": {\n    \"start_date\": \"2025-08-27\",\n    \"end_date\": \"2025-09-26\",\n    \"include_charts\": true,\n    \"export_format\": \"json\"\n  }\n}"}
+{"timestamp":"2025-09-26T22:21:32.670Z","level":"info","message":"Chamando ReportModel.create...","data":null}
+{"timestamp":"2025-09-26T22:21:32.680Z","level":"info","message":"Relatório criado com sucesso:","data":"{\n  \"id\": 3,\n  \"name\": \"sadasdas\",\n  \"description\": \"asdasdas\",\n  \"type\": \"general_tickets\",\n  \"parameters\": \"{\\\"start_date\\\":\\\"2025-08-27\\\",\\\"end_date\\\":\\\"2025-09-26\\\",\\\"include_charts\\\":true,\\\"export_format\\\":\\\"json\\\"}\",\n  \"created_by\": 7,\n  \"is_active\": 1,\n  \"created_at\": \"2025-09-27T01:21:32.000Z\",\n  \"updated_at\": \"2025-09-27T01:21:32.000Z\",\n  \"creator\": {\n    \"id\": 7,\n    \"name\": \"Administrador\",\n    \"email\": \"admin@sistema.com\",\n    \"password\": \"\",\n    \"role\": \"admin\",\n    \"is_active\": true,\n    \"created_at\": \"2025-09-26T22:21:32.679Z\",\n    \"updated_at\": \"2025-09-26T22:21:32.679Z\"\n  }\n}"}
+{"timestamp":"2025-09-26T22:21:32.681Z","level":"info","message":"Relatório criado: sadasdas (ID: 3)","data":null}
+{"timestamp":"2025-09-26T22:21:38.023Z","level":"error","message":"Erro na execução do relatório sadasdas:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-26T22:21:50.440Z","level":"error","message":"Erro na execução do relatório sadasdas:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-26T22:25:54.884Z","level":"info","message":"Relatório executado com sucesso: sadasdas (Execução ID: 6)","data":null}
+{"timestamp":"2025-09-26T22:31:23.065Z","level":"info","message":"Relatório executado com sucesso: sadasdas (Execução ID: 7)","data":null}
+{"timestamp":"2025-09-26T22:39:57.235Z","level":"info","message":"Relatório executado com sucesso: sadasdas (Execução ID: 8)","data":null}
+{"timestamp":"2025-09-26T22:51:29.306Z","level":"error","message":"Erro ao exportar relatório:","data":{}}
+{"timestamp":"2025-09-26T22:51:48.390Z","level":"info","message":"Relatório executado com sucesso: analise categoria (Execução ID: 9)","data":null}
+{"timestamp":"2025-09-26T22:52:12.314Z","level":"info","message":"Relatório executado com sucesso: analise categoria (Execução ID: 10)","data":null}
+{"timestamp":"2025-09-26T22:52:22.500Z","level":"error","message":"Erro ao exportar relatório:","data":{}}
+{"timestamp":"2025-09-26T22:59:33.219Z","level":"info","message":"Execução 8 excluída pelo usuário 7","data":null}
+{"timestamp":"2025-09-26T22:59:36.487Z","level":"info","message":"Execução 7 excluída pelo usuário 7","data":null}
+{"timestamp":"2025-09-26T22:59:38.567Z","level":"info","message":"Execução 6 excluída pelo usuário 7","data":null}
+{"timestamp":"2025-09-26T22:59:40.966Z","level":"info","message":"Execução 10 excluída pelo usuário 7","data":null}
+{"timestamp":"2025-09-26T22:59:44.232Z","level":"info","message":"Execução 9 excluída pelo usuário 7","data":null}
+{"timestamp":"2025-09-26T22:59:46.664Z","level":"info","message":"Execução 3 excluída pelo usuário 7","data":null}
+{"timestamp":"2025-09-26T22:59:48.536Z","level":"info","message":"Execução 2 excluída pelo usuário 7","data":null}
+{"timestamp":"2025-09-26T22:59:50.835Z","level":"info","message":"Execução 1 excluída pelo usuário 7","data":null}
+{"timestamp":"2025-09-26T23:08:52.505Z","level":"info","message":"Relatório personalizado criado: 4 por usuário 7","data":null}
+{"timestamp":"2025-09-26T23:09:11.955Z","level":"error","message":"Erro na execução do relatório teste relatório personalizado:","data":{}}
+{"timestamp":"2025-09-26T23:09:11.980Z","level":"error","message":"Detalhes do erro:","data":{"message":"Tipo de relatório não suportado","stack":"Error: Tipo de relatório não suportado\n    at Function.generateReport (C:\\Users\\samue\\Desktop\\sistema\\src\\services\\ReportService.ts:932:15)\n    at Immediate.<anonymous> (C:\\Users\\samue\\Desktop\\sistema\\src\\controllers\\ReportController.ts:182:50)\n    at processImmediate (node:internal/timers:485:21)","reportType":"custom","parameters":{"start_date":"2025-08-27","end_date":"2025-09-26","include_charts":true,"export_format":"csv"}}}
+{"timestamp":"2025-09-26T23:10:55.531Z","level":"error","message":"Erro ao executar relatório personalizado:","data":{}}
+{"timestamp":"2025-09-26T23:10:55.533Z","level":"error","message":"Erro na execução do relatório teste relatório personalizado:","data":{}}
+{"timestamp":"2025-09-26T23:10:55.557Z","level":"error","message":"Detalhes do erro:","data":{"message":"Erro ao executar relatório personalizado: Cannot read properties of undefined (reading 'map')","stack":"Error: Erro ao executar relatório personalizado: Cannot read properties of undefined (reading 'map')\n    at Function.executeCustomReport (C:\\Users\\samue\\Desktop\\sistema\\src\\services\\CustomReportService.ts:129:13)\n    at Immediate.<anonymous> (C:\\Users\\samue\\Desktop\\sistema\\src\\controllers\\ReportController.ts:187:52)\n    at processImmediate (node:internal/timers:485:21)","reportType":"custom","parameters":{"start_date":"2025-08-27","end_date":"2025-09-26","include_charts":true,"export_format":"csv"}}}
+{"timestamp":"2025-09-26T23:12:39.899Z","level":"info","message":"Executando relatório personalizado:","data":{"reportId":4,"customFields":{},"customFieldsType":"object","customFieldsKeys":[]}}
+{"timestamp":"2025-09-26T23:12:39.900Z","level":"error","message":"Erro ao executar relatório personalizado:","data":{}}
+{"timestamp":"2025-09-26T23:12:39.902Z","level":"error","message":"Erro na execução do relatório teste relatório personalizado:","data":{}}
+{"timestamp":"2025-09-26T23:12:39.930Z","level":"error","message":"Detalhes do erro:","data":{"message":"Erro ao executar relatório personalizado: Nenhum campo foi selecionado para o relatório personalizado","stack":"Error: Erro ao executar relatório personalizado: Nenhum campo foi selecionado para o relatório personalizado\n    at Function.executeCustomReport (C:\\Users\\samue\\Desktop\\sistema\\src\\services\\CustomReportService.ts:134:13)\n    at Immediate.<anonymous> (C:\\Users\\samue\\Desktop\\sistema\\src\\controllers\\ReportController.ts:193:52)\n    at processImmediate (node:internal/timers:485:21)","reportType":"custom","parameters":{"start_date":"2025-08-27","end_date":"2025-09-26","include_charts":true,"export_format":"csv"}}}
+{"timestamp":"2025-09-26T23:16:58.197Z","level":"info","message":"Executando relatório personalizado:","data":{"reportId":4,"customFields":{},"customFieldsType":"object","customFieldsKeys":[]}}
+{"timestamp":"2025-09-26T23:16:58.198Z","level":"error","message":"Erro ao executar relatório personalizado:","data":{}}
+{"timestamp":"2025-09-26T23:16:58.199Z","level":"error","message":"Erro na execução do relatório teste relatório personalizado:","data":{}}
+{"timestamp":"2025-09-26T23:16:58.224Z","level":"error","message":"Detalhes do erro:","data":{"message":"Erro ao executar relatório personalizado: Nenhum campo foi selecionado para o relatório personalizado","stack":"Error: Erro ao executar relatório personalizado: Nenhum campo foi selecionado para o relatório personalizado\n    at Function.executeCustomReport (C:\\Users\\samue\\Desktop\\sistema\\src\\services\\CustomReportService.ts:134:13)\n    at Immediate.<anonymous> (C:\\Users\\samue\\Desktop\\sistema\\src\\controllers\\ReportController.ts:193:52)\n    at processImmediate (node:internal/timers:485:21)","reportType":"custom","parameters":{"start_date":"2025-08-27","end_date":"2025-09-26","include_charts":true,"export_format":"csv"}}}
+{"timestamp":"2025-09-26T23:19:09.539Z","level":"info","message":"Relatório personalizado criado: 5 por usuário 7","data":null}
+{"timestamp":"2025-09-26T23:19:14.683Z","level":"info","message":"Executando relatório personalizado:","data":{"reportId":5,"customFields":{},"customFieldsType":"object","customFieldsKeys":[]}}
+{"timestamp":"2025-09-26T23:19:14.685Z","level":"error","message":"Erro ao executar relatório personalizado:","data":{}}
+{"timestamp":"2025-09-26T23:19:14.686Z","level":"error","message":"Erro na execução do relatório teste relatório personalizado:","data":{}}
+{"timestamp":"2025-09-26T23:19:14.711Z","level":"error","message":"Detalhes do erro:","data":{"message":"Erro ao executar relatório personalizado: Nenhum campo foi selecionado para o relatório personalizado","stack":"Error: Erro ao executar relatório personalizado: Nenhum campo foi selecionado para o relatório personalizado\n    at Function.executeCustomReport (C:\\Users\\samue\\Desktop\\sistema\\src\\services\\CustomReportService.ts:134:13)\n    at Immediate.<anonymous> (C:\\Users\\samue\\Desktop\\sistema\\src\\controllers\\ReportController.ts:193:52)\n    at processImmediate (node:internal/timers:485:21)","reportType":"custom","parameters":{"start_date":"2025-08-27","end_date":"2025-09-26","include_charts":true,"export_format":"csv"}}}
+{"timestamp":"2025-09-26T23:21:42.381Z","level":"info","message":"=== DEBUG RELATÓRIO PERSONALIZADO ===","data":null}
+{"timestamp":"2025-09-26T23:21:42.382Z","level":"info","message":"Report ID:","data":5}
+{"timestamp":"2025-09-26T23:21:42.383Z","level":"info","message":"Report Name:","data":"teste relatório personalizado"}
+{"timestamp":"2025-09-26T23:21:42.384Z","level":"info","message":"Report Type:","data":"custom"}
+{"timestamp":"2025-09-26T23:21:42.385Z","level":"info","message":"Custom Fields (raw):","data":null}
+{"timestamp":"2025-09-26T23:21:42.386Z","level":"info","message":"Custom Fields type:","data":"undefined"}
+{"timestamp":"2025-09-26T23:21:42.387Z","level":"info","message":"Custom Fields is null?","data":null}
+{"timestamp":"2025-09-26T23:21:42.388Z","level":"info","message":"Custom Fields is undefined?","data":true}
+{"timestamp":"2025-09-26T23:21:42.389Z","level":"error","message":"Erro na execução do relatório teste relatório personalizado:","data":{}}
+{"timestamp":"2025-09-26T23:21:42.415Z","level":"error","message":"Detalhes do erro:","data":{"message":"Relatório personalizado não possui configuração de campos (custom_fields é null/undefined)","stack":"Error: Relatório personalizado não possui configuração de campos (custom_fields é null/undefined)\n    at Immediate._onImmediate (C:\\Users\\samue\\Desktop\\sistema\\src\\controllers\\ReportController.ts:196:21)\n    at processImmediate (node:internal/timers:485:21)","reportType":"custom","parameters":{"start_date":"2025-08-27","end_date":"2025-09-26","include_charts":true,"export_format":"csv"}}}
+{"timestamp":"2025-09-26T23:25:40.513Z","level":"info","message":"Relatório executado com sucesso: sadasdas (Execução ID: 17)","data":null}
+{"timestamp":"2025-09-26T23:26:02.028Z","level":"info","message":"=== DEBUG CRIAÇÃO DE RELATÓRIO PERSONALIZADO ===","data":null}
+{"timestamp":"2025-09-26T23:26:02.029Z","level":"info","message":"Name:","data":"sadas"}
+{"timestamp":"2025-09-26T23:26:02.030Z","level":"info","message":"Description:","data":"dasd"}
+{"timestamp":"2025-09-26T23:26:02.031Z","level":"info","message":"CustomFields received:","data":"{\n  \"fields\": [\n    {\n      \"name\": \"ticket_id\",\n      \"label\": \"ID do Chamado\",\n      \"type\": \"number\",\n      \"table\": \"tickets\",\n      \"column\": \"id\"\n    },\n    {\n      \"name\": \"ticket_subject\",\n      \"label\": \"Assunto\",\n      \"type\": \"string\",\n      \"table\": \"tickets\",\n      \"column\": \"subject\"\n    },\n    {\n      \"name\": \"ticket_priority\",\n      \"label\": \"Prioridade\",\n      \"type\": \"string\",\n      \"table\": \"tickets\",\n      \"column\": \"priority\"\n    },\n    {\n      \"name\": \"category_name\",\n      \"label\": \"Nome da Categoria\",\n      \"type\": \"string\",\n      \"table\": \"ticket_categories\",\n      \"column\": \"name\"\n    }\n  ],\n  \"filters\": [],\n  \"groupBy\": [],\n  \"orderBy\": [],\n  \"limit\": 100\n}"}
+{"timestamp":"2025-09-26T23:26:02.033Z","level":"info","message":"CustomFields type:","data":"object"}
+{"timestamp":"2025-09-26T23:26:02.037Z","level":"info","message":"CustomFields keys:","data":["fields","filters","groupBy","orderBy","limit"]}
+{"timestamp":"2025-09-26T23:26:02.038Z","level":"info","message":"Has fields?","data":true}
+{"timestamp":"2025-09-26T23:26:02.039Z","level":"info","message":"Fields value:","data":[{"name":"ticket_id","label":"ID do Chamado","type":"number","table":"tickets","column":"id"},{"name":"ticket_subject","label":"Assunto","type":"string","table":"tickets","column":"subject"},{"name":"ticket_priority","label":"Prioridade","type":"string","table":"tickets","column":"priority"},{"name":"category_name","label":"Nome da Categoria","type":"string","table":"ticket_categories","column":"name"}]}
+{"timestamp":"2025-09-26T23:26:02.040Z","level":"info","message":"Fields is array?","data":true}
+{"timestamp":"2025-09-26T23:26:02.041Z","level":"info","message":"Fields length:","data":4}
+{"timestamp":"2025-09-26T23:26:02.042Z","level":"info","message":"CustomFields stringified:","data":"{\"fields\":[{\"name\":\"ticket_id\",\"label\":\"ID do Chamado\",\"type\":\"number\",\"table\":\"tickets\",\"column\":\"id\"},{\"name\":\"ticket_subject\",\"label\":\"Assunto\",\"type\":\"string\",\"table\":\"tickets\",\"column\":\"subject\"},{\"name\":\"ticket_priority\",\"label\":\"Prioridade\",\"type\":\"string\",\"table\":\"tickets\",\"column\":\"priority\"},{\"name\":\"category_name\",\"label\":\"Nome da Categoria\",\"type\":\"string\",\"table\":\"ticket_categories\",\"column\":\"name\"}],\"filters\":[],\"groupBy\":[],\"orderBy\":[],\"limit\":100}"}
+{"timestamp":"2025-09-26T23:26:02.043Z","level":"info","message":"ReportData to save:","data":"{\n  \"name\": \"sadas\",\n  \"description\": \"dasd\",\n  \"type\": \"custom\",\n  \"parameters\": {},\n  \"custom_fields\": \"{\\\"fields\\\":[{\\\"name\\\":\\\"ticket_id\\\",\\\"label\\\":\\\"ID do Chamado\\\",\\\"type\\\":\\\"number\\\",\\\"table\\\":\\\"tickets\\\",\\\"column\\\":\\\"id\\\"},{\\\"name\\\":\\\"ticket_subject\\\",\\\"label\\\":\\\"Assunto\\\",\\\"type\\\":\\\"string\\\",\\\"table\\\":\\\"tickets\\\",\\\"column\\\":\\\"subject\\\"},{\\\"name\\\":\\\"ticket_priority\\\",\\\"label\\\":\\\"Prioridade\\\",\\\"type\\\":\\\"string\\\",\\\"table\\\":\\\"tickets\\\",\\\"column\\\":\\\"priority\\\"},{\\\"name\\\":\\\"category_name\\\",\\\"label\\\":\\\"Nome da Categoria\\\",\\\"type\\\":\\\"string\\\",\\\"table\\\":\\\"ticket_categories\\\",\\\"column\\\":\\\"name\\\"}],\\\"filters\\\":[],\\\"groupBy\\\":[],\\\"orderBy\\\":[],\\\"limit\\\":100}\",\n  \"custom_query\": null\n}"}
+{"timestamp":"2025-09-26T23:26:02.052Z","level":"info","message":"Relatório personalizado criado: 6 por usuário 7","data":null}
+{"timestamp":"2025-09-26T23:26:09.178Z","level":"info","message":"=== DEBUG RELATÓRIO PERSONALIZADO ===","data":null}
+{"timestamp":"2025-09-26T23:26:09.183Z","level":"info","message":"Report ID:","data":6}
+{"timestamp":"2025-09-26T23:26:09.184Z","level":"info","message":"Report Name:","data":"sadas"}
+{"timestamp":"2025-09-26T23:26:09.185Z","level":"info","message":"Report Type:","data":"custom"}
+{"timestamp":"2025-09-26T23:26:09.186Z","level":"info","message":"Custom Fields (raw):","data":null}
+{"timestamp":"2025-09-26T23:26:09.187Z","level":"info","message":"Custom Fields type:","data":"undefined"}
+{"timestamp":"2025-09-26T23:26:09.188Z","level":"info","message":"Custom Fields is null?","data":null}
+{"timestamp":"2025-09-26T23:26:09.189Z","level":"info","message":"Custom Fields is undefined?","data":true}
+{"timestamp":"2025-09-26T23:26:09.190Z","level":"error","message":"Erro na execução do relatório sadas:","data":{}}
+{"timestamp":"2025-09-26T23:26:09.211Z","level":"error","message":"Detalhes do erro:","data":{"message":"Relatório personalizado não possui configuração de campos (custom_fields é null/undefined)","stack":"Error: Relatório personalizado não possui configuração de campos (custom_fields é null/undefined)\n    at Immediate._onImmediate (C:\\Users\\samue\\Desktop\\sistema\\src\\controllers\\ReportController.ts:196:21)\n    at processImmediate (node:internal/timers:485:21)","reportType":"custom","parameters":{"start_date":"2025-08-27","end_date":"2025-09-26","include_charts":true,"export_format":"csv"}}}
+{"timestamp":"2025-09-26T23:27:57.362Z","level":"info","message":"=== DEBUG RELATÓRIO PERSONALIZADO ===","data":null}
+{"timestamp":"2025-09-26T23:27:57.363Z","level":"info","message":"Report ID:","data":6}
+{"timestamp":"2025-09-26T23:27:57.364Z","level":"info","message":"Report Name:","data":"sadas"}
+{"timestamp":"2025-09-26T23:27:57.364Z","level":"info","message":"Report Type:","data":"custom"}
+{"timestamp":"2025-09-26T23:27:57.365Z","level":"info","message":"Custom Fields (raw):","data":"{\"fields\":[{\"name\":\"ticket_id\",\"label\":\"ID do Chamado\",\"type\":\"number\",\"table\":\"tickets\",\"column\":\"id\"},{\"name\":\"ticket_subject\",\"label\":\"Assunto\",\"type\":\"string\",\"table\":\"tickets\",\"column\":\"subject\"},{\"name\":\"ticket_priority\",\"label\":\"Prioridade\",\"type\":\"string\",\"table\":\"tickets\",\"column\":\"priority\"},{\"name\":\"category_name\",\"label\":\"Nome da Categoria\",\"type\":\"string\",\"table\":\"ticket_categories\",\"column\":\"name\"}],\"filters\":[],\"groupBy\":[],\"orderBy\":[],\"limit\":100}"}
+{"timestamp":"2025-09-26T23:27:57.366Z","level":"info","message":"Custom Fields type:","data":"string"}
+{"timestamp":"2025-09-26T23:27:57.367Z","level":"info","message":"Custom Fields is null?","data":null}
+{"timestamp":"2025-09-26T23:27:57.368Z","level":"info","message":"Custom Fields is undefined?","data":null}
+{"timestamp":"2025-09-26T23:27:57.373Z","level":"info","message":"Custom Fields parsed successfully:","data":{"fields":[{"name":"ticket_id","label":"ID do Chamado","type":"number","table":"tickets","column":"id"},{"name":"ticket_subject","label":"Assunto","type":"string","table":"tickets","column":"subject"},{"name":"ticket_priority","label":"Prioridade","type":"string","table":"tickets","column":"priority"},{"name":"category_name","label":"Nome da Categoria","type":"string","table":"ticket_categories","column":"name"}],"filters":[],"groupBy":[],"orderBy":[],"limit":100}}
+{"timestamp":"2025-09-26T23:27:57.374Z","level":"info","message":"Custom Fields type after parse:","data":"object"}
+{"timestamp":"2025-09-26T23:27:57.375Z","level":"info","message":"Custom Fields keys:","data":["fields","filters","groupBy","orderBy","limit"]}
+{"timestamp":"2025-09-26T23:27:57.376Z","level":"info","message":"Has fields property?","data":true}
+{"timestamp":"2025-09-26T23:27:57.377Z","level":"info","message":"Fields value:","data":[{"name":"ticket_id","label":"ID do Chamado","type":"number","table":"tickets","column":"id"},{"name":"ticket_subject","label":"Assunto","type":"string","table":"tickets","column":"subject"},{"name":"ticket_priority","label":"Prioridade","type":"string","table":"tickets","column":"priority"},{"name":"category_name","label":"Nome da Categoria","type":"string","table":"ticket_categories","column":"name"}]}
+{"timestamp":"2025-09-26T23:27:57.378Z","level":"info","message":"Fields is array?","data":true}
+{"timestamp":"2025-09-26T23:27:57.379Z","level":"info","message":"Fields length:","data":4}
+{"timestamp":"2025-09-26T23:27:57.380Z","level":"info","message":"=== DEBUG CUSTOM REPORT SERVICE ===","data":null}
+{"timestamp":"2025-09-26T23:27:57.381Z","level":"info","message":"Config received:","data":"{\n  \"fields\": [\n    {\n      \"name\": \"ticket_id\",\n      \"label\": \"ID do Chamado\",\n      \"type\": \"number\",\n      \"table\": \"tickets\",\n      \"column\": \"id\"\n    },\n    {\n      \"name\": \"ticket_subject\",\n      \"label\": \"Assunto\",\n      \"type\": \"string\",\n      \"table\": \"tickets\",\n      \"column\": \"subject\"\n    },\n    {\n      \"name\": \"ticket_priority\",\n      \"label\": \"Prioridade\",\n      \"type\": \"string\",\n      \"table\": \"tickets\",\n      \"column\": \"priority\"\n    },\n    {\n      \"name\": \"category_name\",\n      \"label\": \"Nome da Categoria\",\n      \"type\": \"string\",\n      \"table\": \"ticket_categories\",\n      \"column\": \"name\"\n    }\n  ],\n  \"filters\": [],\n  \"groupBy\": [],\n  \"orderBy\": [],\n  \"limit\": 100\n}"}
+{"timestamp":"2025-09-26T23:27:57.382Z","level":"info","message":"Config type:","data":"object"}
+{"timestamp":"2025-09-26T23:27:57.382Z","level":"info","message":"Config keys:","data":["fields","filters","groupBy","orderBy","limit"]}
+{"timestamp":"2025-09-26T23:27:57.383Z","level":"info","message":"Has fields?","data":true}
+{"timestamp":"2025-09-26T23:27:57.387Z","level":"info","message":"Fields value:","data":[{"name":"ticket_id","label":"ID do Chamado","type":"number","table":"tickets","column":"id"},{"name":"ticket_subject","label":"Assunto","type":"string","table":"tickets","column":"subject"},{"name":"ticket_priority","label":"Prioridade","type":"string","table":"tickets","column":"priority"},{"name":"category_name","label":"Nome da Categoria","type":"string","table":"ticket_categories","column":"name"}]}
+{"timestamp":"2025-09-26T23:27:57.388Z","level":"info","message":"Fields type:","data":"object"}
+{"timestamp":"2025-09-26T23:27:57.389Z","level":"info","message":"Fields is array?","data":true}
+{"timestamp":"2025-09-26T23:27:57.389Z","level":"info","message":"Fields length:","data":4}
+{"timestamp":"2025-09-26T23:27:57.391Z","level":"info","message":"Query personalizada gerada:","data":"SELECT\ntickets.id AS ticket_id, tickets.subject AS ticket_subject, tickets.priority AS ticket_priority, ticket_categories.name AS category_name\nFROM tickets LEFT JOIN ticket_categories ON tickets.category_id = ticket_categories.id\nLIMIT 100"}
+{"timestamp":"2025-09-26T23:27:57.392Z","level":"info","message":"Query generated:","data":"SELECT\ntickets.id AS ticket_id, tickets.subject AS ticket_subject, tickets.priority AS ticket_priority, ticket_categories.name AS category_name\nFROM tickets LEFT JOIN ticket_categories ON tickets.category_id = ticket_categories.id\nLIMIT 100"}
+{"timestamp":"2025-09-26T23:27:57.394Z","level":"info","message":"Relatório personalizado executado: 2 registros encontrados","data":null}
+{"timestamp":"2025-09-26T23:27:57.406Z","level":"info","message":"Relatório executado com sucesso: sadas (Execução ID: 19)","data":null}
+{"timestamp":"2025-09-26T23:28:00.734Z","level":"error","message":"Erro ao exportar relatório:","data":{}}
+{"timestamp":"2025-09-26T23:38:11.061Z","level":"info","message":"=== DEBUG CRIAÇÃO DE RELATÓRIO PERSONALIZADO ===","data":null}
+{"timestamp":"2025-09-26T23:38:11.063Z","level":"info","message":"Name:","data":"total de chamados"}
+{"timestamp":"2025-09-26T23:38:11.063Z","level":"info","message":"Description:","data":"chamados"}
+{"timestamp":"2025-09-26T23:38:11.064Z","level":"info","message":"CustomFields received:","data":"{\n  \"fields\": [\n    {\n      \"name\": \"total_tickets\",\n      \"label\": \"Total de Chamados\",\n      \"type\": \"number\",\n      \"table\": \"tickets\",\n      \"column\": \"id\",\n      \"aggregation\": \"count\"\n    }\n  ],\n  \"filters\": [],\n  \"groupBy\": [],\n  \"orderBy\": [],\n  \"limit\": 100\n}"}
+{"timestamp":"2025-09-26T23:38:11.065Z","level":"info","message":"CustomFields type:","data":"object"}
+{"timestamp":"2025-09-26T23:38:11.066Z","level":"info","message":"CustomFields keys:","data":["fields","filters","groupBy","orderBy","limit"]}
+{"timestamp":"2025-09-26T23:38:11.067Z","level":"info","message":"Has fields?","data":true}
+{"timestamp":"2025-09-26T23:38:11.068Z","level":"info","message":"Fields value:","data":[{"name":"total_tickets","label":"Total de Chamados","type":"number","table":"tickets","column":"id","aggregation":"count"}]}
+{"timestamp":"2025-09-26T23:38:11.069Z","level":"info","message":"Fields is array?","data":true}
+{"timestamp":"2025-09-26T23:38:11.070Z","level":"info","message":"Fields length:","data":1}
+{"timestamp":"2025-09-26T23:38:11.071Z","level":"info","message":"CustomFields stringified:","data":"{\"fields\":[{\"name\":\"total_tickets\",\"label\":\"Total de Chamados\",\"type\":\"number\",\"table\":\"tickets\",\"column\":\"id\",\"aggregation\":\"count\"}],\"filters\":[],\"groupBy\":[],\"orderBy\":[],\"limit\":100}"}
+{"timestamp":"2025-09-26T23:38:11.072Z","level":"info","message":"ReportData to save:","data":"{\n  \"name\": \"total de chamados\",\n  \"description\": \"chamados\",\n  \"type\": \"custom\",\n  \"parameters\": {},\n  \"custom_fields\": \"{\\\"fields\\\":[{\\\"name\\\":\\\"total_tickets\\\",\\\"label\\\":\\\"Total de Chamados\\\",\\\"type\\\":\\\"number\\\",\\\"table\\\":\\\"tickets\\\",\\\"column\\\":\\\"id\\\",\\\"aggregation\\\":\\\"count\\\"}],\\\"filters\\\":[],\\\"groupBy\\\":[],\\\"orderBy\\\":[],\\\"limit\\\":100}\",\n  \"custom_query\": null\n}"}
+{"timestamp":"2025-09-26T23:38:11.079Z","level":"info","message":"Relatório personalizado criado: 7 por usuário 7","data":null}
+{"timestamp":"2025-09-26T23:38:16.214Z","level":"info","message":"=== DEBUG RELATÓRIO PERSONALIZADO ===","data":null}
+{"timestamp":"2025-09-26T23:38:16.215Z","level":"info","message":"Report ID:","data":7}
+{"timestamp":"2025-09-26T23:38:16.216Z","level":"info","message":"Report Name:","data":"total de chamados"}
+{"timestamp":"2025-09-26T23:38:16.217Z","level":"info","message":"Report Type:","data":"custom"}
+{"timestamp":"2025-09-26T23:38:16.218Z","level":"info","message":"Custom Fields (raw):","data":"{\"fields\":[{\"name\":\"total_tickets\",\"label\":\"Total de Chamados\",\"type\":\"number\",\"table\":\"tickets\",\"column\":\"id\",\"aggregation\":\"count\"}],\"filters\":[],\"groupBy\":[],\"orderBy\":[],\"limit\":100}"}
+{"timestamp":"2025-09-26T23:38:16.219Z","level":"info","message":"Custom Fields type:","data":"string"}
+{"timestamp":"2025-09-26T23:38:16.220Z","level":"info","message":"Custom Fields is null?","data":null}
+{"timestamp":"2025-09-26T23:38:16.221Z","level":"info","message":"Custom Fields is undefined?","data":null}
+{"timestamp":"2025-09-26T23:38:16.225Z","level":"info","message":"Custom Fields parsed successfully:","data":{"fields":[{"name":"total_tickets","label":"Total de Chamados","type":"number","table":"tickets","column":"id","aggregation":"count"}],"filters":[],"groupBy":[],"orderBy":[],"limit":100}}
+{"timestamp":"2025-09-26T23:38:16.226Z","level":"info","message":"Custom Fields type after parse:","data":"object"}
+{"timestamp":"2025-09-26T23:38:16.227Z","level":"info","message":"Custom Fields keys:","data":["fields","filters","groupBy","orderBy","limit"]}
+{"timestamp":"2025-09-26T23:38:16.228Z","level":"info","message":"Has fields property?","data":true}
+{"timestamp":"2025-09-26T23:38:16.229Z","level":"info","message":"Fields value:","data":[{"name":"total_tickets","label":"Total de Chamados","type":"number","table":"tickets","column":"id","aggregation":"count"}]}
+{"timestamp":"2025-09-26T23:38:16.230Z","level":"info","message":"Fields is array?","data":true}
+{"timestamp":"2025-09-26T23:38:16.231Z","level":"info","message":"Fields length:","data":1}
+{"timestamp":"2025-09-26T23:38:16.232Z","level":"info","message":"=== DEBUG CUSTOM REPORT SERVICE ===","data":null}
+{"timestamp":"2025-09-26T23:38:16.233Z","level":"info","message":"Config received:","data":"{\n  \"fields\": [\n    {\n      \"name\": \"total_tickets\",\n      \"label\": \"Total de Chamados\",\n      \"type\": \"number\",\n      \"table\": \"tickets\",\n      \"column\": \"id\",\n      \"aggregation\": \"count\"\n    }\n  ],\n  \"filters\": [],\n  \"groupBy\": [],\n  \"orderBy\": [],\n  \"limit\": 100\n}"}
+{"timestamp":"2025-09-26T23:38:16.234Z","level":"info","message":"Config type:","data":"object"}
+{"timestamp":"2025-09-26T23:38:16.235Z","level":"info","message":"Config keys:","data":["fields","filters","groupBy","orderBy","limit"]}
+{"timestamp":"2025-09-26T23:38:16.236Z","level":"info","message":"Has fields?","data":true}
+{"timestamp":"2025-09-26T23:38:16.237Z","level":"info","message":"Fields value:","data":[{"name":"total_tickets","label":"Total de Chamados","type":"number","table":"tickets","column":"id","aggregation":"count"}]}
+{"timestamp":"2025-09-26T23:38:16.239Z","level":"info","message":"Fields type:","data":"object"}
+{"timestamp":"2025-09-26T23:38:16.241Z","level":"info","message":"Fields is array?","data":true}
+{"timestamp":"2025-09-26T23:38:16.241Z","level":"info","message":"Fields length:","data":1}
+{"timestamp":"2025-09-26T23:38:16.243Z","level":"info","message":"Query personalizada gerada:","data":"SELECT\nCOUNT(tickets.id) AS total_tickets\nFROM tickets\nLIMIT 100"}
+{"timestamp":"2025-09-26T23:38:16.244Z","level":"info","message":"Query generated:","data":"SELECT\nCOUNT(tickets.id) AS total_tickets\nFROM tickets\nLIMIT 100"}
+{"timestamp":"2025-09-26T23:38:16.249Z","level":"info","message":"Relatório personalizado executado: 1 registros encontrados","data":null}
+{"timestamp":"2025-09-26T23:38:16.259Z","level":"info","message":"Relatório executado com sucesso: total de chamados (Execução ID: 20)","data":null}
+{"timestamp":"2025-09-26T23:38:33.772Z","level":"info","message":"Execução 20 excluída pelo usuário 7","data":null}
+{"timestamp":"2025-09-26T23:38:36.115Z","level":"info","message":"Execução 19 excluída pelo usuário 7","data":null}
+{"timestamp":"2025-09-26T23:38:37.619Z","level":"info","message":"Execução 17 excluída pelo usuário 7","data":null}
+{"timestamp":"2025-09-26T23:56:27.925Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-26T23:57:45.163Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-26T23:57:45.182Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-26T23:57:55.456Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-26T23:57:55.475Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-26T23:58:25.645Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-26T23:58:42.813Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-26T23:58:42.843Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-26T23:59:13.439Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-26T23:59:43.456Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}

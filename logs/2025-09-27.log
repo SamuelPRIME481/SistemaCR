@@ -1,0 +1,482 @@
+{"timestamp":"2025-09-27T00:00:13.443Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:00:43.466Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:01:02.481Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:01:02.513Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:01:08.497Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:01:08.543Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:01:17.510Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:01:17.543Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:01:25.433Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:01:56.437Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:02:26.506Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:02:26.513Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:02:56.429Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:02:56.435Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:02:56.438Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:02:56.445Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:03:56.441Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:03:56.446Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:03:56.449Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:03:56.452Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:04:07.163Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:04:24.177Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:04:30.184Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:06:21.437Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:06:21.444Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:06:21.509Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:06:21.525Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:06:37.565Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:06:37.575Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:06:46.213Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:06:46.224Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:06:46.889Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:06:46.902Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:06:47.394Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:06:47.404Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:12.734Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:12.743Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:13.748Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:13.759Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:16.104Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:16.117Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:16.746Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:16.759Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:17.526Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:17.534Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:18.222Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:18.233Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:22.721Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:22.736Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:23.731Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:23.747Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:24.135Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:24.148Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:24.596Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:24.604Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:24.933Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:24.942Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:25.283Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:25.295Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:25.618Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:25.626Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:25.987Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:25.994Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:26.339Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:26.348Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:26.670Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:26.678Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:26.948Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:26.961Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:27.457Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:27.470Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:27.790Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:27.803Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:28.301Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:28.310Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:28.973Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:28.984Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:29.308Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:29.317Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:29.701Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:29.713Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:30.025Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:30.036Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:35.366Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:35.385Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:35.708Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:35.717Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:36.250Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:36.260Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:36.722Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:36.732Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:37.126Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:37.133Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:37.530Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:37.541Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:38.041Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:38.053Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:46.510Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:46.519Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:47.151Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:07:47.162Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:08:17.425Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:08:47.427Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:08:47.436Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:09:09.724Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:09:09.732Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:09:10.702Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:09:10.710Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:09:27.470Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:09:27.482Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:09:32.472Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:09:32.496Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:10:03.424Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:10:33.431Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:10:33.442Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:10:41.283Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:10:41.284Z","level":"info","message":"Token removido para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:10:41.293Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:11:03.425Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:11:10.204Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:11:16.142Z","level":"info","message":"Token removido para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:11:23.498Z","level":"info","message":"Token removido para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:11:23.650Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:11:33.429Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:11:33.443Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:12:01.455Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:12:01.464Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:12:17.649Z","level":"info","message":"1 tokens inativos removidos","data":null}
+{"timestamp":"2025-09-27T00:12:32.442Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:13:02.437Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:13:02.447Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:13:32.429Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:13:36.424Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:13:43.436Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:13:43.448Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:13:55.412Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:14:02.425Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:14:13.437Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:14:20.424Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:14:29.425Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:14:35.431Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:14:42.437Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:15:26.423Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:16:07.365Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:16:25.250Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:16:26.436Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:16:26.446Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:16:29.525Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:16:31.052Z","level":"info","message":"Token removido para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:16:31.062Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:16:31.065Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:16:31.068Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:16:32.162Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:16:32.772Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:16:33.317Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:16:33.779Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:16:37.820Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:16:40.924Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:16:41.601Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:16:42.141Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:16:45.029Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:16:55.358Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:16:55.368Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:16:56.733Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:17:27.436Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:17:27.446Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:18:17.651Z","level":"info","message":"1 tokens inativos removidos","data":null}
+{"timestamp":"2025-09-27T00:18:20.450Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:18:20.458Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:18:26.076Z","level":"info","message":"Token removido para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:18:27.441Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:18:27.453Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:18:33.471Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:18:55.442Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:20:57.410Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:20:57.437Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:20:57.440Z","level":"info","message":"Token removido para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:22:08.511Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:22:08.632Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:22:12.714Z","level":"info","message":"Token removido para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:22:19.686Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:22:19.716Z","level":"info","message":"Token removido para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:23:16.828Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:23:16.901Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:23:16.906Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:23:16.922Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:23:18.591Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:23:33.965Z","level":"info","message":"Token removido para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:23:33.980Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:23:33.984Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:23:33.988Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:23:33.990Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:23:33.991Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:23:34.865Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:23:37.766Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:23:39.711Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:23:40.479Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:23:41.350Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:23:42.872Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:23:42.881Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:23:52.182Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:24:06.293Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:24:08.520Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:24:26.530Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:24:26.672Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:25:06.448Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8) - Total no cache: 1","data":null}
+{"timestamp":"2025-09-27T00:26:22.969Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7) - Total no cache: 1","data":null}
+{"timestamp":"2025-09-27T00:26:22.984Z","level":"info","message":"Cache limpo completamente - 1 tokens removidos","data":null}
+{"timestamp":"2025-09-27T00:26:22.987Z","level":"info","message":"=== CACHE DE TOKENS (0 tokens) ===","data":null}
+{"timestamp":"2025-09-27T00:26:22.989Z","level":"info","message":"=== FIM CACHE ===","data":null}
+{"timestamp":"2025-09-27T00:26:23.125Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8) - Total no cache: 1","data":null}
+{"timestamp":"2025-09-27T00:26:23.137Z","level":"info","message":"Token ativo adicionado para usuário Administrador (ID: 7) - Total no cache: 2","data":null}
+{"timestamp":"2025-09-27T00:26:38.497Z","level":"info","message":"Token removido para usuário Atendente (ID: 8) - Total no cache: 1","data":null}
+{"timestamp":"2025-09-27T00:26:38.643Z","level":"info","message":"Token ativo adicionado para usuário Atendente (ID: 8) - Total no cache: 2","data":null}
+{"timestamp":"2025-09-27T00:27:55.459Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T00:27:55.471Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T00:28:00.487Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:28:00.495Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:29:00.500Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:29:00.512Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:29:08.128Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:29:15.174Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:29:19.008Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:29:21.376Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:29:24.951Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:29:25.687Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:29:26.575Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:29:27.080Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:29:33.647Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:29:34.662Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:29:36.831Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:29:44.029Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:30:01.436Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:30:01.446Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:30:35.442Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:30:35.452Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:31:36.439Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:31:36.448Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:33:30.036Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:33:30.056Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:33:31.904Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:33:45.463Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:33:48.977Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:33:49.855Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:33:51.429Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:33:52.261Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:33:52.977Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:33:54.073Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:33:54.656Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:33:55.121Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:33:55.567Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:33:58.566Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:33:59.927Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:34:00.800Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:34:02.383Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:34:03.513Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:34:04.120Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:34:07.046Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:34:30.445Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:34:30.458Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:35:30.457Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:35:30.467Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:36:30.445Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:36:30.457Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:37:30.449Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:37:30.459Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:38:30.519Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:38:30.532Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:38:53.861Z","level":"info","message":"1 tokens removidos para usuário ID 8","data":null}
+{"timestamp":"2025-09-27T00:38:53.863Z","level":"info","message":"Logout realizado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:39:02.493Z","level":"info","message":"1 tokens removidos para usuário ID 7","data":null}
+{"timestamp":"2025-09-27T00:39:02.495Z","level":"info","message":"Logout realizado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T00:39:42.364Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:39:42.378Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:39:43.688Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:39:54.728Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:40:01.623Z","level":"info","message":"1 tokens removidos para usuário ID 8","data":null}
+{"timestamp":"2025-09-27T00:40:01.624Z","level":"info","message":"Logout realizado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:40:02.849Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:40:03.616Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:40:04.195Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:40:04.720Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:40:05.168Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:40:09.486Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:40:13.178Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:40:13.902Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:40:15.052Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:40:42.433Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:40:42.445Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:41:40.008Z","level":"info","message":"1 tokens removidos para usuário ID 8","data":null}
+{"timestamp":"2025-09-27T00:41:40.011Z","level":"info","message":"Logout realizado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:42:39.251Z","level":"info","message":"1 tokens removidos para usuário ID 8","data":null}
+{"timestamp":"2025-09-27T00:42:39.253Z","level":"info","message":"Logout realizado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:44:04.661Z","level":"info","message":"1 tokens removidos para usuário ID 8","data":null}
+{"timestamp":"2025-09-27T00:44:04.665Z","level":"info","message":"Logout realizado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:46:53.601Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T00:46:53.610Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T00:46:57.153Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:46:57.162Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:46:58.563Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:11.857Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:15.184Z","level":"info","message":"1 tokens removidos para usuário ID 8","data":null}
+{"timestamp":"2025-09-27T00:47:15.185Z","level":"info","message":"Logout realizado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:47:17.050Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:18.040Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:18.520Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:18.685Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:20.096Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:21.752Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:24.852Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:25.504Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:26.136Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:26.769Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:27.410Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:28.415Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:29.050Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:30.328Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:31.440Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:57.434Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:47:57.445Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:48:07.646Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:48:57.436Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:48:57.447Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:49:56.747Z","level":"info","message":"1 tokens removidos para usuário ID 8","data":null}
+{"timestamp":"2025-09-27T00:49:56.749Z","level":"info","message":"Logout realizado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:50:49.503Z","level":"info","message":"1 tokens removidos para usuário ID 8","data":null}
+{"timestamp":"2025-09-27T00:50:49.504Z","level":"info","message":"Logout realizado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:51:49.077Z","level":"info","message":"1 tokens removidos para usuário ID 8","data":null}
+{"timestamp":"2025-09-27T00:51:49.079Z","level":"info","message":"Logout realizado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:52:29.509Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T00:52:29.518Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T00:52:37.391Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:52:37.400Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:52:57.323Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:53:03.547Z","level":"info","message":"1 tokens removidos para usuário ID 8","data":null}
+{"timestamp":"2025-09-27T00:53:03.548Z","level":"info","message":"Logout realizado para usuário Atendente (ID: 8)","data":null}
+{"timestamp":"2025-09-27T00:53:08.666Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:53:09.724Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:53:32.474Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:53:37.405Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:53:37.414Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:53:41.078Z","level":"info","message":"1 tokens removidos para usuário ID 9","data":null}
+{"timestamp":"2025-09-27T00:53:41.079Z","level":"info","message":"Logout realizado para usuário Usuário (ID: 9)","data":null}
+{"timestamp":"2025-09-27T00:53:42.062Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:53:46.546Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:54:37.445Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:54:37.456Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:55:37.442Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:55:37.451Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:56:23.485Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:56:23.498Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:57:24.436Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:57:24.446Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T00:58:17.459Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:58:17.473Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:59:18.449Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T00:59:18.466Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T01:00:18.431Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:00:18.439Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T01:01:18.447Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:01:18.456Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T01:01:54.512Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:01:54.544Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:02:01.652Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:02:01.654Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:02:04.943Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:02:04.956Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:02:13.299Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:02:13.306Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:03:13.431Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T01:04:13.421Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T01:05:13.427Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T01:06:13.426Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T01:07:13.421Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T01:07:48.319Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:07:48.321Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:07:54.546Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:07:54.561Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:07:58.028Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:07:58.036Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:07:58.759Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:07:58.760Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:08:56.794Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:08:56.806Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:13:07.376Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:13:07.384Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:13:09.455Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:13:09.457Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:13:15.700Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:13:15.708Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:14:09.441Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:14:20.057Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:14:20.067Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:14:26.491Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:14:26.499Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:14:33.556Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:14:33.566Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:19:23.568Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:19:23.580Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:23:02.098Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:23:02.108Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:23:05.364Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:23:05.373Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:29:59.631Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:29:59.634Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:35:07.612Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:35:07.620Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:35:18.014Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:35:18.024Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:35:22.994Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:35:23.001Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:35:23.980Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:35:23.982Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:40:44.675Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:40:44.678Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:40:45.848Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:40:45.855Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:40:48.407Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:40:48.415Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:40:50.722Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:40:50.725Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:40:51.499Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:40:51.508Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:41:00.844Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:41:00.847Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T01:41:01.222Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T01:41:01.231Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T19:47:11.119Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:47:11.123Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:47:15.162Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:47:15.169Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:48:17.066Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T19:48:17.086Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T19:49:19.195Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:49:19.197Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:50:20.187Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T19:51:18.829Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:51:18.837Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:52:02.252Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:52:02.254Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:52:04.156Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:52:04.173Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:52:42.350Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:52:42.364Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:53:29.117Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T19:53:29.123Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T19:54:09.479Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T19:54:09.488Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T19:54:11.406Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T19:54:11.414Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T19:54:14.000Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T19:55:42.206Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:55:42.213Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:55:44.989Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T19:55:45.007Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T19:55:58.810Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T19:55:58.819Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T19:56:01.496Z","level":"error","message":"Erro ao obter métricas de usuários:","data":{"errno":1,"code":"SQLITE_ERROR"}}
+{"timestamp":"2025-09-27T19:56:33.264Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:56:33.266Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:57:11.567Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:57:11.568Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:57:23.465Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T19:58:23.469Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T19:59:23.472Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T20:00:24.178Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T20:00:45.208Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T20:00:53.068Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T20:00:53.070Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T20:01:29.194Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T20:05:08.141Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T20:05:08.153Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T20:06:08.131Z","level":"info","message":"Atividade rastreada para usuário 7: heartbeat","data":null}
+{"timestamp":"2025-09-27T20:12:01.942Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T20:12:01.945Z","level":"info","message":"Atividade rastreada para usuário 7: page_view","data":null}
+{"timestamp":"2025-09-27T20:12:21.607Z","level":"info","message":"Relatório excluído: ID 6","data":null}
+{"timestamp":"2025-09-27T20:12:27.252Z","level":"info","message":"2 tokens removidos para usuário ID 7","data":null}
+{"timestamp":"2025-09-27T20:12:27.253Z","level":"info","message":"Logout realizado para usuário Administrador (ID: 7)","data":null}
+{"timestamp":"2025-09-27T20:14:13.470Z","level":"info","message":"Atividade rastreada para usuário 8: page_view","data":null}
+{"timestamp":"2025-09-27T20:14:13.475Z","level":"info","message":"Atividade rastreada para usuário 8: page_view","data":null}
+{"timestamp":"2025-09-27T20:14:33.333Z","level":"info","message":"Atividade rastreada para usuário 8: page_view","data":null}
+{"timestamp":"2025-09-27T20:14:33.335Z","level":"info","message":"Atividade rastreada para usuário 8: page_view","data":null}

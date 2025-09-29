@@ -1,0 +1,28 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const ReportController_1 = require("../controllers/ReportController");
+const auth_1 = require("../middleware/auth");
+const validation_1 = require("../middleware/validation");
+const report_1 = require("../schemas/report");
+const types_1 = require("../types");
+const router = (0, express_1.Router)();
+router.use(auth_1.authMiddleware);
+router.post('/', (0, validation_1.validateRequest)(report_1.reportSchema.create), ReportController_1.ReportController.createReport);
+router.get('/', ReportController_1.ReportController.getReports);
+router.get('/:id', ReportController_1.ReportController.getReportById);
+router.put('/:id', (0, validation_1.validateRequest)(report_1.reportSchema.update), ReportController_1.ReportController.updateReport);
+router.delete('/:id', (0, auth_1.authorize)(types_1.UserRole.ADMIN), ReportController_1.ReportController.deleteReport);
+router.post('/:id/execute', (0, validation_1.validateRequest)(report_1.reportExecutionSchema), ReportController_1.ReportController.executeReport);
+router.get('/:id/executions', ReportController_1.ReportController.getExecutionStatus);
+router.get('/executions/:executionId/result', ReportController_1.ReportController.getExecutionResult);
+router.get('/executions/:executionId/export', ReportController_1.ReportController.exportReport);
+router.delete('/executions/:executionId', ReportController_1.ReportController.deleteExecution);
+router.get('/custom/fields', ReportController_1.ReportController.getAvailableFields);
+router.post('/custom', ReportController_1.ReportController.createCustomReport);
+router.post('/:id/execute-custom', ReportController_1.ReportController.executeCustomReport);
+router.post('/schedules', (0, validation_1.validateRequest)(report_1.reportScheduleSchema), ReportController_1.ReportController.createSchedule);
+router.get('/:reportId/schedules', ReportController_1.ReportController.getSchedules);
+router.delete('/schedules/:scheduleId', ReportController_1.ReportController.deleteSchedule);
+exports.default = router;
+//# sourceMappingURL=reports.js.map

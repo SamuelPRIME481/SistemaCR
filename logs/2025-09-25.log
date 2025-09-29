@@ -1,0 +1,23 @@
+{"timestamp":"2025-09-25T19:53:42.052Z","level":"info","message":"Relatório criado: volume (ID: 1)","data":null}
+{"timestamp":"2025-09-25T19:53:51.492Z","level":"info","message":"Relatório executado com sucesso: volume (Execução ID: 1)","data":null}
+{"timestamp":"2025-09-25T19:54:04.744Z","level":"error","message":"Erro ao exportar relatório:","data":{}}
+{"timestamp":"2025-09-25T19:58:11.814Z","level":"error","message":"Erro ao exportar relatório:","data":{}}
+{"timestamp":"2025-09-25T20:04:16.577Z","level":"error","message":"Erro ao exportar relatório:","data":{}}
+{"timestamp":"2025-09-25T20:07:46.946Z","level":"info","message":"Relatório criado: analise categoria (ID: 2)","data":null}
+{"timestamp":"2025-09-25T20:07:51.506Z","level":"info","message":"Relatório executado com sucesso: analise categoria (Execução ID: 2)","data":null}
+{"timestamp":"2025-09-25T20:07:55.981Z","level":"info","message":"Relatório executado com sucesso: analise categoria (Execução ID: 3)","data":null}
+{"timestamp":"2025-09-25T20:08:00.459Z","level":"error","message":"Erro ao exportar relatório:","data":{}}
+{"timestamp":"2025-09-25T20:10:01.323Z","level":"error","message":"Erro ao exportar relatório:","data":{}}
+{"timestamp":"2025-09-25T20:39:18.423Z","level":"error","message":"Erro ao criar relatório:","data":{"errno":19,"code":"SQLITE_CONSTRAINT"}}
+{"timestamp":"2025-09-25T20:39:19.907Z","level":"error","message":"Erro ao criar relatório:","data":{"errno":19,"code":"SQLITE_CONSTRAINT"}}
+{"timestamp":"2025-09-25T20:39:26.428Z","level":"error","message":"Erro ao criar relatório:","data":{"errno":19,"code":"SQLITE_CONSTRAINT"}}
+{"timestamp":"2025-09-25T20:44:21.931Z","level":"error","message":"Erro ao criar relatório:","data":{"errno":19,"code":"SQLITE_CONSTRAINT"}}
+{"timestamp":"2025-09-25T20:44:26.892Z","level":"error","message":"Erro ao criar relatório:","data":{"errno":19,"code":"SQLITE_CONSTRAINT"}}
+{"timestamp":"2025-09-25T20:47:27.805Z","level":"info","message":"=== INÍCIO CREATE REPORT ===","data":null}
+{"timestamp":"2025-09-25T20:47:27.806Z","level":"info","message":"Request body:","data":"{\n  \"name\": \"sdffdsfds\",\n  \"description\": \"sdfsdfsdf\",\n  \"type\": \"general_tickets\",\n  \"parameters\": {\n    \"start_date\": \"2025-08-26\",\n    \"end_date\": \"2025-09-25\",\n    \"include_charts\": true,\n    \"export_format\": \"json\"\n  }\n}"}
+{"timestamp":"2025-09-25T20:47:27.806Z","level":"info","message":"User ID:","data":7}
+{"timestamp":"2025-09-25T20:47:27.807Z","level":"info","message":"Report data:","data":"{\n  \"name\": \"sdffdsfds\",\n  \"description\": \"sdfsdfsdf\",\n  \"type\": \"general_tickets\",\n  \"parameters\": {\n    \"start_date\": \"2025-08-26\",\n    \"end_date\": \"2025-09-25\",\n    \"include_charts\": true,\n    \"export_format\": \"json\"\n  }\n}"}
+{"timestamp":"2025-09-25T20:47:27.808Z","level":"info","message":"Chamando ReportModel.create...","data":null}
+{"timestamp":"2025-09-25T20:47:27.812Z","level":"error","message":"=== ERRO NO CREATE REPORT ===","data":null}
+{"timestamp":"2025-09-25T20:47:27.813Z","level":"error","message":"Erro detalhado:","data":{"errno":19,"code":"SQLITE_CONSTRAINT"}}
+{"timestamp":"2025-09-25T20:47:27.813Z","level":"error","message":"Stack trace:","data":"Error: SQLITE_CONSTRAINT: CHECK constraint failed: type IN ('sla_performance', 'ticket_volume', 'attendant_performance', 'category_analysis', 'custom')"}

@@ -1,0 +1,488 @@
+================================================================================
+                    DOCUMENTAÇÃO COMPLETA DO SISTEMA
+                    SISTEMA DE CHAMADOS FINANCEIRO
+                    VERSÃO 1.0.0
+================================================================================
+
+ÍNDICE GERAL
+================================================================================
+1. VISÃO GERAL DO SISTEMA
+2. ARQUITETURA E TECNOLOGIAS
+3. ESTRUTURA DO PROJETO
+4. CONFIGURAÇÃO E INSTALAÇÃO
+5. BANCO DE DADOS
+6. API - ENDPOINTS COMPLETOS
+7. SISTEMA DE AUTENTICAÇÃO
+8. SISTEMA DE LOGS
+9. FRONTEND
+10. DEPLOY E PRODUÇÃO
+11. TROUBLESHOOTING
+12. EXEMPLOS DE USO
+13. PROBLEMAS COMUNS
+14. MANUTENÇÃO E MONITORAMENTO
+
+================================================================================
+1. VISÃO GERAL DO SISTEMA
+================================================================================
+
+O Sistema de Chamados Financeiro é uma aplicação web completa desenvolvida para 
+gerenciar tickets de suporte no setor financeiro. O sistema oferece funcionalidades 
+completas para usuários, atendentes e administradores, com foco em SLA, 
+notificações em tempo real e relatórios avançados.
+
+CARACTERÍSTICAS PRINCIPAIS:
+- Sistema de tickets com SLA configurável
+- Autenticação JWT com roles (user, attendant, admin)
+- Upload de anexos com validação
+- Notificações em tempo real
+- Dashboard com métricas em tempo real
+- Sistema de relatórios avançado
+- Tema escuro/claro
+- Interface responsiva
+- API REST completa
+- Logs estruturados
+- Rate limiting
+- Validação de dados robusta
+
+FUNCIONALIDADES POR PERFIL:
+
+USUÁRIOS (user):
+- Criar e acompanhar chamados
+- Upload de anexos
+- Visualizar histórico de interações
+- Receber notificações
+- Reabrir chamados resolvidos
+
+ATENDENTES (attendant):
+- Visualizar chamados atribuídos
+- Atribuição automática por categoria
+- Gerenciar status de chamados
+- Responder a chamados
+- Acessar dashboard de métricas
+
+ADMINISTRADORES (admin):
+- Gerenciar usuários e categorias
+- Configurar SLA por categoria
+- Acessar relatórios completos
+- Monitorar performance do sistema
+- Configurar sistema
+
+================================================================================
+2. ARQUITETURA E TECNOLOGIAS
+================================================================================
+
+ARQUITETURA:
+- Backend: Node.js + Express + TypeScript
+- Frontend: React + TypeScript + Vite
+- Banco de Dados: SQLite
+- Autenticação: JWT (JSON Web Tokens)
+- Upload: Multer
+- Validação: Joi
+- Logs: Sistema customizado
+- Build: TypeScript Compiler + Vite
+
+STACK TECNOLÓGICO COMPLETO:
+
+BACKEND:
+- Node.js 16+
+- Express.js 4.18.2
+- TypeScript 5.3.3
+- SQLite3 5.1.6
+- JWT (jsonwebtoken) 9.0.2
+- bcryptjs 2.4.3 (hash de senhas)
+- Multer 1.4.5 (upload de arquivos)
+- Joi 17.11.0 (validação)
+- Nodemailer 6.9.7 (emails)
+- ExcelJS 4.4.0 (relatórios Excel)
+- Helmet 7.1.0 (segurança)
+- CORS 2.8.5 (Cross-Origin)
+- Compression 1.7.4 (compressão)
+- Express Rate Limit 7.1.5 (rate limiting)
+
+FRONTEND:
+- React 18.2.0
+- TypeScript 5.2.2
+- Vite 5.0.0 (build tool)
+- React Router DOM 6.20.1
+- Tailwind CSS 3.3.6
+- Lucide React 0.294.0 (ícones)
+- React Hot Toast 2.4.1 (notificações)
+- Axios 1.6.2 (HTTP client)
+- Recharts 2.8.0 (gráficos)
+- Date-fns 2.30.0 (manipulação de datas)
+- clsx 2.0.0 (classes condicionais)
+
+FERRAMENTAS DE DESENVOLVIMENTO:
+- ts-node-dev (desenvolvimento)
+- Concurrently (execução paralela)
+- Jest (testes)
+- ESLint (linting)
+- PostCSS + Autoprefixer
+
+================================================================================
+3. ESTRUTURA DO PROJETO
+================================================================================
+
+sistema/
+├── src/                           # Backend (Node.js + Express + TypeScript)
+│   ├── config/
+│   │   └── database.ts            # Configurações do banco
+│   ├── controllers/               # Controladores da API
+│   │   ├── AuthController.ts      # Autenticação
+│   │   ├── UserController.ts      # Usuários
+│   │   ├── TicketController.ts    # Chamados
+│   │   ├── CategoryController.ts  # Categorias
+│   │   ├── DashboardController.ts # Dashboard
+│   │   ├── NotificationController.ts # Notificações
+│   │   ├── AttachmentController.ts # Anexos
+│   │   ├── ReportController.ts    # Relatórios
+│   │   ├── SystemConfigController.ts # Configurações
+│   │   └── AdminMetricsController.ts # Métricas admin
+│   ├── database/
+│   │   ├── connection.ts          # Conexão SQLite
+│   │   ├── schema.sql            # Schema do banco
+│   │   ├── migrate.ts            # Migrações
+│   │   └── optimize.ts           # Otimizações
+│   ├── middleware/
+│   │   ├── auth.ts               # Middleware de autenticação
+│   │   ├── validation.ts         # Validação de dados
+│   │   ├── upload.ts             # Upload de arquivos
+│   │   └── errorHandler.ts       # Tratamento de erros
+│   ├── models/                   # Modelos de dados
+│   │   ├── User.ts
+│   │   ├── Ticket.ts
+│   │   ├── Category.ts
+│   │   ├── Notification.ts
+│   │   ├── Attachment.ts
+│   │   ├── Report.ts
+│   │   └── SystemConfig.ts
+│   ├── routes/                   # Rotas da API
+│   │   ├── auth.ts
+│   │   ├── users.ts
+│   │   ├── tickets.ts
+│   │   ├── categories.ts
+│   │   ├── dashboard.ts
+│   │   ├── notifications.ts
+│   │   ├── attachments.ts
+│   │   ├── reports.ts
+│   │   ├── system.ts
+│   │   ├── categoryAssignments.ts
+│   │   └── admin-metrics.ts
+│   ├── schemas/                  # Schemas de validação
+│   │   ├── auth.ts
+│   │   ├── user.ts
+│   │   ├── ticket.ts
+│   │   ├── category.ts
+│   │   └── report.ts
+│   ├── services/                 # Lógica de negócio
+│   │   ├── AuthService.ts
+│   │   ├── UserService.ts
+│   │   ├── TicketService.ts
+│   │   ├── CategoryService.ts
+│   │   ├── NotificationService.ts
+│   │   ├── AttachmentService.ts
+│   │   ├── ReportService.ts
+│   │   ├── EmailService.ts
+│   │   └── StatusUpdateService.ts
+│   ├── types/
+│   │   └── index.ts              # Definições de tipos TypeScript
+│   ├── utils/
+│   │   └── logger.ts             # Sistema de logs
+│   └── server.ts                 # Arquivo principal do servidor
+├── frontend/                     # Frontend (React + TypeScript + Vite)
+│   ├── src/
+│   │   ├── components/           # Componentes React
+│   │   │   ├── ui/              # Componentes base
+│   │   │   ├── forms/           # Formulários
+│   │   │   ├── charts/          # Gráficos
+│   │   │   └── layout/          # Layout
+│   │   ├── pages/               # Páginas da aplicação
+│   │   │   ├── Dashboard.tsx
+│   │   │   ├── Tickets.tsx
+│   │   │   ├── Users.tsx
+│   │   │   ├── Reports.tsx
+│   │   │   └── Settings.tsx
+│   │   ├── contexts/            # Contextos React
+│   │   │   ├── AuthContext.tsx
+│   │   │   └── ThemeContext.tsx
+│   │   ├── services/            # Serviços de API
+│   │   │   ├── api.ts
+│   │   │   ├── auth.ts
+│   │   │   ├── tickets.ts
+│   │   │   └── reports.ts
+│   │   ├── types/               # Tipos TypeScript
+│   │   │   └── index.ts
+│   │   ├── utils/               # Utilitários
+│   │   │   ├── constants.ts
+│   │   │   └── helpers.ts
+│   │   └── App.tsx              # Componente principal
+│   ├── public/                  # Arquivos estáticos
+│   ├── dist/                    # Build de produção
+│   ├── package.json
+│   ├── vite.config.ts
+│   ├── tailwind.config.js
+│   └── tsconfig.json
+├── database/
+│   ├── chamados.db              # Banco SQLite
+│   ├── chamados.db-shm          # Shared memory
+│   └── chamados.db-wal          # Write-ahead log
+├── uploads/                     # Arquivos enviados
+├── logs/                        # Logs do sistema
+├── dist/                        # Build do backend
+├── package.json                 # Dependências principais
+├── tsconfig.json               # Configuração TypeScript
+├── env.example                 # Exemplo de variáveis de ambiente
+└── README.md                   # Documentação básica
+
+================================================================================
+4. CONFIGURAÇÃO E INSTALAÇÃO
+================================================================================
+
+PRÉ-REQUISITOS:
+- Node.js 16.0 ou superior
+- npm 7.0 ou superior
+- Git (opcional)
+
+INSTALAÇÃO COMPLETA:
+
+1. CLONAR O REPOSITÓRIO:
+git clone [URL_DO_REPOSITORIO]
+cd sistema
+
+2. INSTALAR DEPENDÊNCIAS:
+npm run install:all
+
+3. CONFIGURAR VARIÁVEIS DE AMBIENTE:
+cp env.example .env
+# Editar o arquivo .env com suas configurações
+
+4. EXECUTAR MIGRAÇÕES:
+npm run migrate
+
+5. INICIAR O SISTEMA:
+npm run dev:all
+
+VARIÁVEIS DE AMBIENTE (.env):
+================================================================================
+# Configurações do Servidor
+PORT=3000
+NODE_ENV=development
+HOST=0.0.0.0
+
+# Configurações do Banco de Dados
+DB_PATH=./database/chamados.db
+
+# Configurações de Autenticação
+JWT_SECRET=sua_chave_secreta_jwt_aqui
+JWT_EXPIRES_IN=24h
+
+# Configurações de E-mail (opcional)
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=seu_email@gmail.com
+SMTP_PASS=sua_senha_app_gmail
+SMTP_FROM=Sistema de Chamados <seu_email@gmail.com>
+
+# Configurações de Upload
+UPLOAD_PATH=./uploads
+MAX_FILE_SIZE=10485760
+
+# Configurações de SLA (em horas)
+SLA_FIRST_RESPONSE=4
+SLA_RESOLUTION=24
+REOPEN_DAYS=7
+
+SCRIPTS DISPONÍVEIS:
+================================================================================
+# Desenvolvimento
+npm run dev:all          # Inicia backend e frontend simultaneamente
+npm run dev:backend      # Inicia apenas o backend
+npm run dev:frontend     # Inicia apenas o frontend
+npm run dev              # Alias para dev:backend
+
+# Build
+npm run build            # Compila o backend TypeScript
+npm run build:all        # Compila backend e frontend
+
+# Instalação
+npm run install:all      # Instala dependências do backend e frontend
+
+# Banco de Dados
+npm run migrate          # Executa migrações do banco de dados
+npm run optimize         # Otimiza o banco de dados
+
+# Produção
+npm start                # Inicia o servidor em modo produção
+
+================================================================================
+5. BANCO DE DADOS
+================================================================================
+
+SISTEMA: SQLite 3
+LOCALIZAÇÃO: ./database/chamados.db
+OTIMIZAÇÕES: WAL mode, cache de 10MB, memory mapping 256MB
+
+TABELAS PRINCIPAIS:
+
+1. USERS (Usuários)
+- id: INTEGER PRIMARY KEY
+- name: VARCHAR(255) NOT NULL
+- email: VARCHAR(255) UNIQUE NOT NULL
+- password: VARCHAR(255) NOT NULL (bcrypt hash)
+- role: VARCHAR(20) CHECK ('user', 'attendant', 'admin')
+- is_active: BOOLEAN DEFAULT 1
+- created_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+- updated_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+
+2. TICKETS (Chamados)
+- id: INTEGER PRIMARY KEY
+- user_id: INTEGER NOT NULL (FK users.id)
+- attendant_id: INTEGER (FK users.id)
+- category_id: INTEGER NOT NULL (FK ticket_categories.id)
+- subject: VARCHAR(255) NOT NULL
+- description: TEXT NOT NULL
+- status: VARCHAR(30) CHECK ('open', 'in_progress', 'pending_user', 'pending_third_party', 'resolved', 'closed', 'overdue_first_response', 'overdue_resolution')
+- priority: VARCHAR(10) CHECK ('low', 'medium', 'high', 'urgent')
+- sla_first_response: DATETIME NOT NULL
+- sla_resolution: DATETIME NOT NULL
+- created_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+- updated_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+- closed_at: DATETIME
+- reopened_at: DATETIME
+
+3. TICKET_CATEGORIES (Categorias)
+- id: INTEGER PRIMARY KEY
+- name: VARCHAR(100) UNIQUE NOT NULL
+- description: TEXT
+- sla_first_response_hours: INTEGER NOT NULL DEFAULT 4
+- sla_resolution_hours: INTEGER NOT NULL DEFAULT 24
+- is_active: BOOLEAN DEFAULT 1
+- created_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+- updated_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+
+4. TICKET_HISTORY (Histórico)
+- id: INTEGER PRIMARY KEY
+- ticket_id: INTEGER NOT NULL (FK tickets.id)
+- author_id: INTEGER NOT NULL (FK users.id)
+- message: TEXT NOT NULL
+- attachment: VARCHAR(255)
+- created_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+
+5. TICKET_MESSAGES (Mensagens)
+- id: INTEGER PRIMARY KEY
+- ticket_id: INTEGER NOT NULL (FK tickets.id)
+- user_id: INTEGER NOT NULL (FK users.id)
+- message: TEXT NOT NULL
+- is_internal: BOOLEAN DEFAULT 0
+- created_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+
+6. ATTACHMENTS (Anexos)
+- id: INTEGER PRIMARY KEY
+- ticket_id: INTEGER NOT NULL (FK tickets.id)
+- message_id: INTEGER (FK ticket_messages.id)
+- user_id: INTEGER NOT NULL (FK users.id)
+- original_name: VARCHAR(255) NOT NULL
+- file_name: VARCHAR(255) NOT NULL
+- file_path: VARCHAR(500) NOT NULL
+- file_size: INTEGER NOT NULL
+- mime_type: VARCHAR(100) NOT NULL
+- created_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+
+7. NOTIFICATIONS (Notificações)
+- id: INTEGER PRIMARY KEY
+- user_id: INTEGER NOT NULL (FK users.id)
+- ticket_id: INTEGER NOT NULL (FK tickets.id)
+- type: VARCHAR(30) CHECK ('status_change', 'new_message', 'sla_alert', 'ticket_reopened')
+- title: VARCHAR(255) NOT NULL
+- message: TEXT NOT NULL
+- is_read: BOOLEAN DEFAULT 0
+- created_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+
+8. SYSTEM_CONFIG (Configurações)
+- id: INTEGER PRIMARY KEY
+- key: VARCHAR(100) UNIQUE NOT NULL
+- value: TEXT NOT NULL
+- description: TEXT
+- updated_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+
+9. CATEGORY_ASSIGNMENTS (Atribuições)
+- id: INTEGER PRIMARY KEY
+- category_id: INTEGER NOT NULL (FK ticket_categories.id)
+- attendant_id: INTEGER NOT NULL (FK users.id)
+- is_active: BOOLEAN DEFAULT 1
+- created_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+- updated_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+
+10. REPORTS (Relatórios)
+- id: INTEGER PRIMARY KEY
+- name: VARCHAR(255) NOT NULL
+- description: TEXT
+- type: VARCHAR(50) CHECK ('sla_performance', 'ticket_volume', 'attendant_performance', 'category_analysis', 'tickets_by_attendant', 'general_tickets', 'custom')
+- parameters: TEXT (JSON)
+- custom_fields: TEXT (JSON)
+- custom_query: TEXT
+- created_by: INTEGER NOT NULL (FK users.id)
+- is_active: BOOLEAN DEFAULT 1
+- created_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+- updated_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+
+11. REPORT_EXECUTIONS (Execuções de Relatórios)
+- id: INTEGER PRIMARY KEY
+- report_id: INTEGER NOT NULL (FK reports.id)
+- executed_by: INTEGER NOT NULL (FK users.id)
+- status: VARCHAR(20) CHECK ('running', 'completed', 'failed')
+- parameters: TEXT (JSON)
+- result_data: TEXT (JSON)
+- file_path: VARCHAR(500)
+- error_message: TEXT
+- started_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+- completed_at: DATETIME
+
+12. REPORT_SCHEDULES (Agendamentos)
+- id: INTEGER PRIMARY KEY
+- report_id: INTEGER NOT NULL (FK reports.id)
+- name: VARCHAR(255) NOT NULL
+- frequency: VARCHAR(20) CHECK ('daily', 'weekly', 'monthly')
+- day_of_week: INTEGER (0-6 para weekly)
+- day_of_month: INTEGER (1-31 para monthly)
+- time: VARCHAR(5) (HH:MM formato 24h)
+- recipients: TEXT (JSON com emails)
+- is_active: BOOLEAN DEFAULT 1
+- last_executed: DATETIME
+- next_execution: DATETIME
+- created_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+- updated_at: DATETIME DEFAULT CURRENT_TIMESTAMP
+
+ÍNDICES PARA PERFORMANCE:
+- idx_tickets_user_id
+- idx_tickets_attendant_id
+- idx_tickets_status
+- idx_tickets_category_id
+- idx_tickets_created_at
+- idx_ticket_history_ticket_id
+- idx_ticket_messages_ticket_id
+- idx_notifications_user_id
+- idx_attachments_ticket_id
+
+TRIGGERS:
+- update_users_updated_at
+- update_tickets_updated_at
+- update_ticket_categories_updated_at
+- update_reports_updated_at
+- update_report_schedules_updated_at
+
+CONFIGURAÇÕES PADRÃO:
+- SLA primeira resposta: 4 horas
+- SLA resolução: 24 horas
+- Reabertura: 7 dias
+- Tamanho máximo arquivo: 10MB
+- Tipos permitidos: pdf,doc,docx,xls,xlsx,jpg,jpeg,png
+- Notificações por email: habilitadas
+
+CATEGORIAS PADRÃO:
+1. Dúvida de Pagamento (SLA: 4h/24h)
+2. Reembolso (SLA: 2h/12h)
+3. Nota Fiscal (SLA: 4h/48h)
+4. Adiantamento (SLA: 2h/8h)
+5. Outros (SLA: 8h/72h)
+

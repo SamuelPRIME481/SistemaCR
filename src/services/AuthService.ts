@@ -1,0 +1,199 @@
+import jwt from 'jsonwebtoken';
+import { UserModel } from '../models/User';
+import { User, UserRole, LoginRequest, AuthResponse, CreateUserRequest } from '../types';
+import { config } from '../config/database';
+import { tokenCacheService } from './TokenCacheService';
+import { logger } from '../utils/logger';
+
+// Função auxiliar para gerar token JWT
+function generateToken(payload: any, secret: string, expiresIn: string): string {
+  return (jwt.sign as any)(payload, secret, { expiresIn });
+}
+
+export class AuthService {
+  static async login(credentials: LoginRequest): Promise<AuthResponse> {
+    const user = await UserModel.findByEmail(credentials.email);
+    
+    if (!user || !user.is_active) {
+      throw new Error('Credenciais inválidas');
+    }
+
+    const isValidPassword = await UserModel.verifyPassword(user, credentials.password);
+    
+    if (!isValidPassword) {
+      throw new Error('Credenciais inválidas');
+    }
+
+    const token = generateToken(
+      { userId: user.id, role: user.role },
+      config.jwt.secret,
+      config.jwt.expiresIn
+    );
+
+    // Adicionar token ao cache (usuário ficou online)
+    tokenCacheService.addActiveToken(token, {
+      userId: user.id,
+      userRole: user.role,
+      userName: user.name,
+      userEmail: user.email
+    });
+
+    const { password, ...userWithoutPassword } = user;
+
+    return {
+      user: userWithoutPassword,
+      token
+    };
+  }
+
+  static async register(userData: CreateUserRequest): Promise<AuthResponse> {
+    try {
+      logger.info('Iniciando processo de registro no serviço', { 
+        email: userData.email,
+        name: userData.name,
+        role: userData.role
+      }, 'AUTH');
+
+      // Verificar se email já existe
+      logger.debug('Verificando se email já existe', { email: userData.email }, 'AUTH');
+      const existingUser = await UserModel.findByEmail(userData.email);
+      if (existingUser) {
+        logger.warn('Email já cadastrado', { email: userData.email }, 'AUTH');
+        throw new Error('Email já cadastrado');
+      }
+
+      // Criar usuário
+      logger.debug('Criando usuário no banco de dados', { 
+        email: userData.email,
+        name: userData.name,
+        role: userData.role
+      }, 'AUTH');
+      const user = await UserModel.create(userData);
+      logger.success('Usuário criado no banco de dados', { 
+        userId: user.id,
+        email: user.email,
+        role: user.role
+      }, 'AUTH');
+
+      // Gerar token
+      logger.debug('Gerando token JWT', { userId: user.id }, 'AUTH');
+      const token = generateToken(
+        { userId: user.id, role: user.role },
+        config.jwt.secret,
+        config.jwt.expiresIn
+      );
+
+      // Adicionar token ao cache (usuário ficou online)
+      logger.debug('Adicionando token ao cache', { userId: user.id }, 'AUTH');
+      tokenCacheService.addActiveToken(token, {
+        userId: user.id,
+        userRole: user.role,
+        userName: user.name,
+        userEmail: user.email
+      });
+
+      const { password, ...userWithoutPassword } = user;
+
+      logger.success('Registro concluído com sucesso', { 
+        userId: user.id,
+        email: user.email,
+        role: user.role
+      }, 'AUTH');
+
+      return {
+        user: userWithoutPassword,
+        token
+      };
+    } catch (error) {
+      logger.error('Erro no serviço de registro', { 
+        email: userData.email,
+        error: error instanceof Error ? error.message : 'Unknown error',
+        stack: error instanceof Error ? error.stack : undefined
+      }, 'AUTH');
+      throw error;
+    }
+  }
+
+  static async refreshToken(userId: number): Promise<string> {
+    const user = await UserModel.findById(userId);
+    
+    if (!user || !user.is_active) {
+      throw new Error('Usuário não encontrado');
+    }
+
+    return generateToken(
+      { userId: user.id, role: user.role },
+      config.jwt.secret,
+      config.jwt.expiresIn
+    );
+  }
+
+  static async changePassword(userId: number, currentPassword: string, newPassword: string): Promise<void> {
+    const user = await UserModel.findById(userId);
+    
+    if (!user) {
+      throw new Error('Usuário não encontrado');
+    }
+
+    const isValidPassword = await UserModel.verifyPassword(user, currentPassword);
+    
+    if (!isValidPassword) {
+      throw new Error('Senha atual incorreta');
+    }
+
+    await UserModel.updatePassword(userId, newPassword);
+  }
+
+  static async resetPassword(email: string): Promise<void> {
+    const user = await UserModel.findByEmail(email);
+    
+    if (!user || !user.is_active) {
+      throw new Error('Email não encontrado');
+    }
+
+    // Aqui você implementaria o envio de email com link de reset
+    // Por enquanto, apenas logamos
+    console.log(`Reset de senha solicitado para: ${email}`);
+  }
+
+  static validatePassword(password: string): { isValid: boolean; errors: string[] } {
+    const errors: string[] = [];
+
+    if (password.length < 6) {
+      errors.push('Senha deve ter pelo menos 6 caracteres');
+    }
+
+    if (!/[A-Z]/.test(password)) {
+      errors.push('Senha deve conter pelo menos uma letra maiúscula');
+    }
+
+    if (!/[a-z]/.test(password)) {
+      errors.push('Senha deve conter pelo menos uma letra minúscula');
+    }
+
+    if (!/[0-9]/.test(password)) {
+      errors.push('Senha deve conter pelo menos um número');
+    }
+
+    return {
+      isValid: errors.length === 0,
+      errors
+    };
+  }
+
+  static validateEmail(email: string): boolean {
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    return emailRegex.test(email);
+  }
+
+  static generateRandomPassword(length: number = 12): string {
+    const charset = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*';
+    let password = '';
+    
+    for (let i = 0; i < length; i++) {
+      password += charset.charAt(Math.floor(Math.random() * charset.length));
+    }
+    
+    return password;
+  }
+}

@@ -1,0 +1,1 @@
+{"version":3,"file":"SystemConfig.d.ts","sourceRoot":"","sources":["../../src/models/SystemConfig.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,YAAY,EAAE,MAAM,UAAU,CAAC;AAExC,qBAAa,iBAAiB;WACf,eAAe,IAAI,OAAO,CAAC,YAAY,CAAC;WA+CxC,kBAAkB,CAAC,OAAO,EAAE,OAAO,CAAC,YAAY,CAAC,GAAG,OAAO,CAAC,YAAY,CAAC;WAuCzE,cAAc,IAAI,OAAO,CAAC,GAAG,CAAC;CAqB5C"}

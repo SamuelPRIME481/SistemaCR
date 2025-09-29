@@ -1,0 +1,780 @@
+================================================================================
+7. SISTEMA DE AUTENTICAÇÃO
+================================================================================
+
+TIPO: JWT (JSON Web Tokens)
+ALGORITMO: HS256
+EXPIRAÇÃO: 24 horas (configurável)
+REFRESH: Suportado
+
+FLUXO DE AUTENTICAÇÃO:
+1. Usuário faz login com email/senha
+2. Sistema valida credenciais
+3. Gera JWT com payload do usuário
+4. Retorna token para o cliente
+5. Cliente inclui token no header Authorization
+6. Middleware valida token em cada requisição
+
+PAYLOAD DO TOKEN:
+{
+  "id": number,
+  "email": "string",
+  "role": "user|attendant|admin",
+  "iat": number,
+  "exp": number
+}
+
+MIDDLEWARE DE AUTENTICAÇÃO:
+- Verifica presença do token
+- Valida assinatura e expiração
+- Adiciona dados do usuário ao req.user
+- Bloqueia requisições inválidas
+
+ROLES E PERMISSÕES:
+- USER: Criar chamados, visualizar próprios chamados
+- ATTENDANT: Todas permissões de USER + gerenciar chamados atribuídos
+- ADMIN: Todas permissões + gerenciar usuários, categorias, sistema
+
+SEGURANÇA:
+- Senhas hasheadas com bcrypt (salt rounds: 12)
+- Tokens JWT com chave secreta forte
+- Rate limiting em endpoints de autenticação
+- Validação de entrada rigorosa
+- Headers de segurança (Helmet)
+
+================================================================================
+8. SISTEMA DE LOGS
+================================================================================
+
+LOCALIZAÇÃO: ./logs/
+FORMATO: JSON estruturado
+ROTAÇÃO: Diária (um arquivo por dia)
+NÍVEIS: info, warn, error, debug, success
+
+ESTRUTURA DO LOG:
+{
+  "timestamp": "2024-01-01T12:00:00.000Z",
+  "level": "info",
+  "message": "API Request: POST /api/tickets",
+  "context": "API",
+  "data": {
+    "method": "POST",
+    "url": "/api/tickets",
+    "body": "{\"subject\":\"Teste\"}",
+    "user": {"id": 1, "role": "user"}
+  },
+  "stack": null,
+  "pid": 1234,
+  "memory": {
+    "rss": 123456,
+    "heapTotal": 123456,
+    "heapUsed": 123456,
+    "external": 123456
+  },
+  "uptime": 3600
+}
+
+TIPOS DE LOG:
+
+1. API REQUESTS:
+- Todas as requisições HTTP
+- Método, URL, body, usuário
+- Tempo de resposta
+- Status code
+
+2. AUTH EVENTS:
+- Login/logout
+- Registro de usuários
+- Mudanças de senha
+- Tokens inválidos
+
+3. DATABASE OPERATIONS:
+- Queries executadas
+- Erros de banco
+- Operações de migração
+
+4. BUSINESS LOGIC:
+- Criação de chamados
+- Mudanças de status
+- Atribuições
+- Notificações enviadas
+
+5. SYSTEM EVENTS:
+- Inicialização do servidor
+- Erros críticos
+- Performance issues
+
+CONFIGURAÇÃO:
+- Nível debug apenas em desenvolvimento
+- Logs de erro sempre salvos
+- Rotação automática de arquivos
+- Compressão de logs antigos (opcional)
+
+MONITORAMENTO:
+- Logs em tempo real via console
+- Arquivos organizados por data
+- Estrutura JSON para parsing
+- Integração com ferramentas de monitoramento
+
+================================================================================
+9. FRONTEND
+================================================================================
+
+TECNOLOGIAS:
+- React 18.2.0
+- TypeScript 5.2.2
+- Vite 5.0.0
+- Tailwind CSS 3.3.6
+- React Router DOM 6.20.1
+
+ESTRUTURA DE COMPONENTES:
+
+1. LAYOUT:
+- Header: Navegação, perfil do usuário, notificações
+- Sidebar: Menu de navegação (colapsível)
+- Main: Conteúdo principal
+- Footer: Informações do sistema
+
+2. PÁGINAS:
+- Login: Autenticação de usuários
+- Register: Registro de novos usuários
+- Dashboard: Visão geral e métricas
+- Tickets: Lista e gerenciamento de chamados
+- Users: Gerenciamento de usuários (admin)
+- Categories: Gerenciamento de categorias (admin)
+- Reports: Relatórios e exportação
+- Settings: Configurações do sistema
+
+3. COMPONENTES UI:
+- Button: Botões com variantes
+- Input: Campos de entrada
+- Modal: Janelas modais
+- Table: Tabelas com paginação
+- Chart: Gráficos (Recharts)
+- Toast: Notificações (React Hot Toast)
+- Loading: Estados de carregamento
+
+4. FORMULÁRIOS:
+- LoginForm: Autenticação
+- RegisterForm: Registro
+- TicketForm: Criação de chamados
+- UserForm: Gerenciamento de usuários
+- CategoryForm: Gerenciamento de categorias
+- ReportForm: Criação de relatórios
+
+5. CONTEXTOS:
+- AuthContext: Estado de autenticação
+- ThemeContext: Tema escuro/claro
+- NotificationContext: Notificações em tempo real
+
+FUNCIONALIDADES:
+
+1. AUTENTICAÇÃO:
+- Login/logout
+- Registro de usuários
+- Proteção de rotas
+- Renovação automática de token
+
+2. DASHBOARD:
+- Métricas em tempo real
+- Gráficos interativos
+- Atividades recentes
+- Filtros por período
+
+3. CHAMADOS:
+- Lista com filtros avançados
+- Criação de novos chamados
+- Visualização detalhada
+- Histórico de interações
+- Upload de anexos
+- Mudança de status
+
+4. USUÁRIOS (Admin):
+- Lista com paginação
+- Criação/edição/remoção
+- Geração de senhas
+- Ativação/desativação
+
+5. CATEGORIAS (Admin):
+- Gerenciamento completo
+- Configuração de SLA
+- Atribuição a atendentes
+
+6. RELATÓRIOS:
+- Criação de relatórios customizados
+- Execução e exportação
+- Agendamento automático
+- Visualização de dados
+
+7. NOTIFICAÇÕES:
+- Lista de notificações
+- Marcação como lida
+- Contador de não lidas
+- Atualização em tempo real
+
+TEMA ESCURO:
+- Alternância automática baseada no sistema
+- Persistência da escolha do usuário
+- Transições suaves
+- Consistência visual
+
+RESPONSIVIDADE:
+- Mobile-first design
+- Breakpoints: sm (640px), md (768px), lg (1024px), xl (1280px)
+- Sidebar colapsível em mobile
+- Tabelas com scroll horizontal
+
+ESTADO GLOBAL:
+- Context API para estado compartilhado
+- Persistência no localStorage
+- Sincronização entre abas
+
+ROTEAMENTO:
+- React Router DOM v6
+- Rotas protegidas por autenticação
+- Lazy loading de componentes
+- Navegação programática
+
+BUILD E DEPLOY:
+- Vite para build otimizado
+- TypeScript compilation
+- Tailwind CSS purging
+- Assets otimizados
+- Source maps em desenvolvimento
+
+================================================================================
+10. DEPLOY E PRODUÇÃO
+================================================================================
+
+PREPARAÇÃO PARA PRODUÇÃO:
+
+1. CONFIGURAÇÃO DE AMBIENTE:
+```bash
+# Copiar arquivo de exemplo
+cp env.example .env
+
+# Configurar variáveis de produção
+NODE_ENV=production
+PORT=3000
+HOST=0.0.0.0
+JWT_SECRET=chave_super_secreta_producao
+DB_PATH=./database/chamados.db
+```
+
+2. BUILD DO SISTEMA:
+```bash
+# Instalar dependências
+npm run install:all
+
+# Build do backend
+npm run build
+
+# Build do frontend
+cd frontend && npm run build
+
+# Build completo
+npm run build:all
+```
+
+3. EXECUÇÃO EM PRODUÇÃO:
+```bash
+# Iniciar servidor
+npm start
+
+# Com PM2 (recomendado)
+pm2 start dist/server.js --name "sistema-chamados"
+pm2 startup
+pm2 save
+```
+
+CONFIGURAÇÃO DE SERVIDOR:
+
+1. NGINX (Recomendado):
+```nginx
+server {
+    listen 80;
+    server_name seu-dominio.com;
+    
+    location / {
+        proxy_pass http://localhost:3000;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_cache_bypass $http_upgrade;
+    }
+}
+```
+
+2. APACHE:
+```apache
+<VirtualHost *:80>
+    ServerName seu-dominio.com
+    ProxyPreserveHost On
+    ProxyPass / http://localhost:3000/
+    ProxyPassReverse / http://localhost:3000/
+</VirtualHost>
+```
+
+3. PM2 CONFIGURAÇÃO:
+```json
+{
+  "apps": [{
+    "name": "sistema-chamados",
+    "script": "dist/server.js",
+    "instances": "max",
+    "exec_mode": "cluster",
+    "env": {
+      "NODE_ENV": "production",
+      "PORT": 3000
+    },
+    "log_file": "./logs/combined.log",
+    "out_file": "./logs/out.log",
+    "error_file": "./logs/error.log",
+    "log_date_format": "YYYY-MM-DD HH:mm:ss Z"
+  }]
+}
+```
+
+BACKUP E SEGURANÇA:
+
+1. BACKUP DO BANCO:
+```bash
+# Backup manual
+cp database/chamados.db backup/chamados_$(date +%Y%m%d).db
+
+# Backup automático (cron)
+0 2 * * * cp /path/to/database/chamados.db /path/to/backup/chamados_$(date +\%Y\%m\%d).db
+```
+
+2. BACKUP DE ARQUIVOS:
+```bash
+# Backup dos uploads
+tar -czf uploads_$(date +%Y%m%d).tar.gz uploads/
+
+# Backup completo
+tar -czf sistema_backup_$(date +%Y%m%d).tar.gz \
+  --exclude=node_modules \
+  --exclude=frontend/node_modules \
+  --exclude=logs \
+  .
+```
+
+3. MONITORAMENTO:
+- Logs em /logs/
+- Métricas de performance
+- Uso de memória e CPU
+- Status do banco de dados
+
+SSL/HTTPS:
+
+1. CERTIFICADO SSL:
+```bash
+# Com Let's Encrypt
+certbot --nginx -d seu-dominio.com
+```
+
+2. NGINX COM SSL:
+```nginx
+server {
+    listen 443 ssl http2;
+    server_name seu-dominio.com;
+    
+    ssl_certificate /etc/letsencrypt/live/seu-dominio.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/seu-dominio.com/privkey.pem;
+    
+    location / {
+        proxy_pass http://localhost:3000;
+        # ... outras configurações
+    }
+}
+
+server {
+    listen 80;
+    server_name seu-dominio.com;
+    return 301 https://$server_name$request_uri;
+}
+```
+
+FIREWALL:
+```bash
+# UFW (Ubuntu)
+ufw allow 22
+ufw allow 80
+ufw allow 443
+ufw enable
+
+# iptables
+iptables -A INPUT -p tcp --dport 22 -j ACCEPT
+iptables -A INPUT -p tcp --dport 80 -j ACCEPT
+iptables -A INPUT -p tcp --dport 443 -j ACCEPT
+iptables -A INPUT -j DROP
+```
+
+================================================================================
+11. TROUBLESHOOTING
+================================================================================
+
+PROBLEMAS COMUNS E SOLUÇÕES:
+
+1. ERRO DE CONEXÃO COM BANCO:
+Sintoma: "Erro ao conectar com o banco de dados"
+Solução:
+- Verificar se o diretório database/ existe
+- Verificar permissões de escrita
+- Executar: npm run migrate
+
+2. TOKEN JWT INVÁLIDO:
+Sintoma: "Token inválido" ou 401 Unauthorized
+Solução:
+- Verificar JWT_SECRET no .env
+- Fazer logout e login novamente
+- Verificar expiração do token
+
+3. ERRO DE UPLOAD:
+Sintoma: "Erro ao fazer upload" ou 413 Payload Too Large
+Solução:
+- Verificar tamanho do arquivo (máx 10MB)
+- Verificar tipos permitidos
+- Verificar permissões da pasta uploads/
+
+4. FRONTEND NÃO CARREGA:
+Sintoma: Página em branco ou erros de console
+Solução:
+- Verificar se o build foi executado
+- Verificar se o servidor está rodando
+- Limpar cache do navegador
+- Verificar console do navegador
+
+5. RATE LIMIT EXCEDIDO:
+Sintoma: "Muitas requisições" ou 429 Too Many Requests
+Solução:
+- Aguardar o tempo de reset
+- Verificar se não há loop infinito
+- Ajustar limites no código se necessário
+
+6. ERRO DE PERMISSÃO:
+Sintoma: 403 Forbidden
+Solução:
+- Verificar role do usuário
+- Verificar se está autenticado
+- Verificar permissões específicas
+
+7. PROBLEMAS DE CORS:
+Sintoma: Erro de CORS no navegador
+Solução:
+- Verificar configuração de CORS
+- Verificar origem da requisição
+- Verificar headers permitidos
+
+8. BANCO DE DADOS CORROMPIDO:
+Sintoma: Erros de SQL ou dados inconsistentes
+Solução:
+- Restaurar backup
+- Executar: npm run optimize
+- Verificar integridade do banco
+
+9. MEMÓRIA INSUFICIENTE:
+Sintoma: "Out of memory" ou travamentos
+Solução:
+- Aumentar memória do Node.js
+- Otimizar queries do banco
+- Limpar logs antigos
+- Reiniciar o servidor
+
+10. LOGS NÃO APARECEM:
+Sintoma: Arquivos de log vazios
+Solução:
+- Verificar permissões da pasta logs/
+- Verificar configuração do logger
+- Verificar nível de log
+
+COMANDOS DE DIAGNÓSTICO:
+
+1. VERIFICAR STATUS:
+```bash
+# Status do servidor
+curl http://localhost:3000/health
+
+# Status da API
+curl http://localhost:3000/api
+
+# Logs em tempo real
+tail -f logs/$(date +%Y-%m-%d).log
+```
+
+2. VERIFICAR BANCO:
+```bash
+# Conectar ao banco
+sqlite3 database/chamados.db
+
+# Verificar tabelas
+.tables
+
+# Verificar integridade
+PRAGMA integrity_check;
+
+# Sair
+.quit
+```
+
+3. VERIFICAR PROCESSOS:
+```bash
+# Processos Node.js
+ps aux | grep node
+
+# Portas em uso
+netstat -tulpn | grep :3000
+
+# Uso de memória
+free -h
+```
+
+4. VERIFICAR LOGS:
+```bash
+# Últimos erros
+grep "error" logs/$(date +%Y-%m-%d).log
+
+# Logs de API
+grep "API" logs/$(date +%Y-%m-%d).log
+
+# Logs de autenticação
+grep "AUTH" logs/$(date +%Y-%m-%d).log
+```
+
+================================================================================
+12. EXEMPLOS DE USO
+================================================================================
+
+CRIAÇÃO DE PRIMEIRO USUÁRIO ADMIN:
+
+1. Iniciar o sistema:
+```bash
+npm run dev:all
+```
+
+2. Acessar: http://localhost:3001/register
+
+3. Preencher dados:
+- Nome: Administrador
+- Email: admin@empresa.com
+- Senha: senha123
+- Role: admin
+
+4. Fazer login e acessar o sistema
+
+CRIAÇÃO DE CATEGORIA:
+
+1. Fazer login como admin
+2. Acessar Categorias
+3. Clicar em "Nova Categoria"
+4. Preencher:
+- Nome: Suporte Técnico
+- Descrição: Problemas técnicos
+- SLA Primeira Resposta: 2 horas
+- SLA Resolução: 8 horas
+
+CRIAÇÃO DE CHAMADO:
+
+1. Fazer login como usuário
+2. Acessar Chamados
+3. Clicar em "Novo Chamado"
+4. Preencher:
+- Categoria: Dúvida de Pagamento
+- Assunto: Dúvida sobre fatura
+- Descrição: Detalhes do problema
+- Prioridade: Média
+
+ATRIBUIÇÃO DE CHAMADO:
+
+1. Fazer login como atendente
+2. Acessar Dashboard
+3. Ver chamados abertos
+4. Clicar em "Assumir" ou "Atribuir"
+
+GERAÇÃO DE RELATÓRIO:
+
+1. Fazer login como admin
+2. Acessar Relatórios
+3. Clicar em "Novo Relatório"
+4. Escolher tipo: "Performance de SLA"
+5. Configurar parâmetros:
+- Período: Último mês
+- Categorias: Todas
+6. Executar relatório
+7. Exportar em Excel/PDF
+
+CONFIGURAÇÃO DE NOTIFICAÇÕES:
+
+1. Acessar Configurações
+2. Configurar SMTP:
+- Host: smtp.gmail.com
+- Porta: 587
+- Usuário: seu-email@gmail.com
+- Senha: senha-de-app
+3. Salvar configurações
+
+================================================================================
+13. PROBLEMAS COMUNS
+================================================================================
+
+1. "Cannot find module" errors:
+- Executar: npm install
+- Verificar Node.js version
+- Limpar node_modules e reinstalar
+
+2. "Port already in use":
+- Matar processo na porta 3000
+- Usar porta diferente
+- Verificar se outro servidor está rodando
+
+3. "Database is locked":
+- Verificar se outro processo está usando o banco
+- Reiniciar o servidor
+- Verificar permissões do arquivo
+
+4. "JWT_SECRET is required":
+- Configurar JWT_SECRET no .env
+- Reiniciar o servidor
+- Verificar se o arquivo .env existe
+
+5. "Upload failed":
+- Verificar pasta uploads/
+- Verificar permissões
+- Verificar tamanho do arquivo
+
+6. "CORS error":
+- Verificar configuração de CORS
+- Verificar origem da requisição
+- Verificar headers
+
+7. "Rate limit exceeded":
+- Aguardar reset do limite
+- Verificar se não há loop
+- Ajustar configurações
+
+8. "Memory leak":
+- Reiniciar o servidor
+- Verificar queries do banco
+- Limpar logs antigos
+
+9. "Frontend not loading":
+- Verificar build do frontend
+- Verificar se o servidor está rodando
+- Limpar cache do navegador
+
+10. "Database migration failed":
+- Verificar permissões
+- Verificar espaço em disco
+- Restaurar backup
+
+================================================================================
+14. MANUTENÇÃO E MONITORAMENTO
+================================================================================
+
+TAREFAS DIÁRIAS:
+- Verificar logs de erro
+- Verificar espaço em disco
+- Verificar status do servidor
+- Verificar backups
+
+TAREFAS SEMANAIS:
+- Limpar logs antigos
+- Verificar performance do banco
+- Atualizar dependências
+- Verificar segurança
+
+TAREFAS MENSALS:
+- Backup completo do sistema
+- Análise de performance
+- Revisão de logs
+- Atualização de segurança
+
+MONITORAMENTO:
+
+1. LOGS:
+- Verificar logs diários
+- Monitorar erros
+- Analisar performance
+
+2. BANCO DE DADOS:
+- Verificar tamanho
+- Otimizar queries
+- Verificar integridade
+
+3. SISTEMA:
+- Uso de CPU e memória
+- Espaço em disco
+- Uptime do servidor
+
+4. APLICAÇÃO:
+- Tempo de resposta
+- Taxa de erro
+- Uso de recursos
+
+COMANDOS DE MANUTENÇÃO:
+
+1. LIMPEZA DE LOGS:
+```bash
+# Remover logs antigos (manter últimos 30 dias)
+find logs/ -name "*.log" -mtime +30 -delete
+
+# Comprimir logs antigos
+gzip logs/*.log
+```
+
+2. OTIMIZAÇÃO DO BANCO:
+```bash
+# Executar otimização
+npm run optimize
+
+# Verificar integridade
+sqlite3 database/chamados.db "PRAGMA integrity_check;"
+```
+
+3. BACKUP:
+```bash
+# Backup do banco
+cp database/chamados.db backup/chamados_$(date +%Y%m%d).db
+
+# Backup completo
+tar -czf backup_$(date +%Y%m%d).tar.gz \
+  --exclude=node_modules \
+  --exclude=frontend/node_modules \
+  --exclude=logs \
+  .
+```
+
+4. MONITORAMENTO:
+```bash
+# Status do sistema
+pm2 status
+
+# Logs em tempo real
+pm2 logs
+
+# Métricas
+pm2 monit
+```
+
+ALERTAS RECOMENDADOS:
+- Erro 500 em mais de 5% das requisições
+- Tempo de resposta > 5 segundos
+- Uso de memória > 80%
+- Espaço em disco < 20%
+- Falha de backup
+- Banco de dados corrompido
+
+================================================================================
+FIM DA DOCUMENTAÇÃO
+================================================================================
+
+Esta documentação cobre todos os aspectos do Sistema de Chamados Financeiro.
+Para dúvidas ou suporte, consulte os logs do sistema ou entre em contato
+com a equipe de desenvolvimento.
+
+Versão: 1.0.0
+Última atualização: Janeiro 2024
